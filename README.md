@@ -1,13 +1,8 @@
 # Leak-free Re-evaluation of Phage Host-range Prediction Benchmarks
 
-[![CI](https://github.com/OWNER/REPO/actions/workflows/test.yml/badge.svg)](https://github.com/OWNER/REPO/actions/workflows/test.yml)
+[![CI](https://github.com/keito-git/phage-host-paper1/actions/workflows/test.yml/badge.svg)](https://github.com/keito-git/phage-host-paper1/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-blue)](https://www.python.org/)
-
-> Replace `OWNER/REPO` in the badge URL above with the actual GitHub
-> path once the repository is published. The workflow file itself is
-> already in `.github/workflows/test.yml` and exercises pytest + ruff +
-> mypy on Python 3.11.
 
 This repository accompanies **Paper 1**, a leak-free re-evaluation of
 *Klebsiella pneumoniae* phage host-range prediction. Every numerical
@@ -26,8 +21,8 @@ phage-host specificity at the strain level" (Zenodo record
 The companion code provides:
 
 1. **Leak-free split builders** — RBP-level cluster split (E5) and
-   phage-level connected-component split (F0), both backed by MMseqs2
-   `linclust`. Connected-component decomposition has a hermetic
+   phage-level connected-component split (F0), both backed by the MMseqs2
+   cascaded clustering workflow (`mmseqs easy-cluster`). Connected-component decomposition has a hermetic
    integrity test that runs in CI.
 2. **Five-method benchmark** — `esm650_xgb`, `esm650_logreg`,
    `simple_xgb`, `simple_logreg`, `homology_1nn`, `kmer_markov`
@@ -52,7 +47,33 @@ The companion code provides:
 7. **Label-shuffle negative controls** — two independent runs:
    `simple_xgb` × `rbp_cluster` × 3 seeds (E-α) and the headline
    configuration `esm650_xgb` × `phage_component` × 5 seeds (E-α2).
-8. **Stats utilities** — fast DeLong implementation
+8. **Control splits that vary only the partitioning scheme** (G1) —
+   random pair, random phage and host K-locus grouping, so that the
+   effect of grouping can be separated from the effects of features,
+   model class and hyperparameters. Results in
+   `reports/g1_control_summary.csv`.
+9. **Clustering-threshold sensitivity** (G2) — the RBP-cluster split
+   rebuilt at MMseqs2 identity thresholds of 0.40, 0.30 and 0.25.
+   Results in `reports/g2_identity_sweep_summary.csv`, cluster
+   granularity in `reports/g2_identity_sweep_clusters.csv`.
+10. **Residual-signal and KL-heterogeneity permutation tests** (G4) —
+   10,000 test-label permutations per run, and 2,000 permutations of
+   the host-to-KL mapping. Results in
+   `reports/g4_residual_permutation.csv`,
+   `reports/g4_ktype_heterogeneity.csv` and
+   `reports/g4_ktype_per_kl.csv`.
+11. **Split leakage verification** — `reports/g3_split_leakage_verification.csv`
+   records, for every split file, the number of phages and clusters
+   shared between partitions. The cluster-aware splits share none. The
+   `control_random_pair` and `control_klocus_group` schemes share
+   phages by design, because they partition pairs and hosts
+   respectively rather than phages.
+12. **Split indices** — `data/splits/` holds the train/validation/test
+   assignment of every split used in the paper, as gzipped CSV with
+   columns `host_id, phage_id, label, cluster_id, split`. Sequence
+   columns are omitted; they are recoverable from the upstream Zenodo
+   record.
+13. **Stats utilities** — fast DeLong implementation
    (Sun & Xu 2014) numerically validated against R `pROC`, plus
    stratified pair-level bootstrap (1000 resamples).
 

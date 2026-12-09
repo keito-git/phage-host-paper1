@@ -228,8 +228,10 @@ The project also includes top-level companion directories:
   `random`, `numpy`, `torch`, and `torch.mps` (when available). The
   five seeds `{42, 43, 44, 45, 46}` are used identically for split
   generation, classifier training, and bootstrap resampling.
-- **Cluster-aware splits** — both splits use MMseqs2 `linclust` to
-  prevent identity-based leakage between train and test. The
+- **Cluster-aware splits** — both splits use the MMseqs2 cascaded
+  clustering workflow (`mmseqs easy-cluster`) at a minimum sequence
+  identity of 0.5 to prevent identity-based leakage between train and
+  test. The
   phage-level split additionally enforces that phages sharing any RBP
   cluster co-locate in the same partition (connected-component
   decomposition).

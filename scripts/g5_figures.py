@@ -79,20 +79,22 @@ def paper_figure(d: pd.DataFrame, prev: float, out: Path) -> None:
         ax.set_ylabel(label, fontsize=10)
         ax.tick_params(labelsize=8.5)
         ax.grid(axis="y", lw=0.4, alpha=0.35, zorder=0)
-    axes[0].axhline(UPSTREAM_HEADLINE, ls="--", lw=0.9, color="#555555", zorder=1)
-    axes[0].axhline(UPSTREAM_LOWER, ls=":", lw=0.9, color="#555555", zorder=1)
-    axes[0].axhline(0.5, ls="-", lw=0.7, color="#999999", zorder=1)
-    axes[0].text(4.35, UPSTREAM_HEADLINE, "0.818 upstream", fontsize=7,
-                 color="#555555", va="bottom", ha="right")
-    axes[0].text(4.35, UPSTREAM_LOWER, "0.657 upstream", fontsize=7,
-                 color="#555555", va="bottom", ha="right")
-    axes[0].text(0.05, 0.5, "chance", fontsize=7, color="#999999", va="bottom")
-    axes[1].axhline(prev, ls="-", lw=0.7, color="#999999", zorder=1)
-    axes[1].text(4.35, prev, f"positive rate {prev:.3f}", fontsize=7,
-                 color="#999999", va="bottom", ha="right")
+    # Reference lines are named in the legend. Inline labels cannot be placed
+    # anywhere on these axes without crossing a series or an error bar.
+    axes[0].axhline(UPSTREAM_HEADLINE, ls="--", lw=0.9, color="#555555",
+                    zorder=1, label=f"{UPSTREAM_HEADLINE:.3f} upstream")
+    axes[0].axhline(UPSTREAM_LOWER, ls=":", lw=0.9, color="#555555",
+                    zorder=1, label=f"{UPSTREAM_LOWER:.3f} upstream")
+    axes[0].axhline(0.5, ls="-", lw=0.7, color="#999999", zorder=1,
+                    label="chance")
+    axes[1].axhline(prev, ls="-", lw=0.7, color="#999999", zorder=1,
+                    label=f"positive rate {prev:.3f}")
     axes[0].set_ylim(0.26, 0.96)
     axes[1].set_ylim(-0.04, 0.70)
-    axes[0].legend(fontsize=8, frameon=False, loc="lower left")
+    axes[0].legend(fontsize=7.5, frameon=False, loc="lower left",
+                   handlelength=2.2, labelspacing=0.3)
+    axes[1].legend(fontsize=7.5, frameon=False, loc="upper right",
+                   handlelength=2.2)
     for ax, tag in zip(axes, ("(a)", "(b)")):
         ax.set_title(tag, fontsize=10, loc="left")
     fig.supxlabel("Partitioning scheme, from most lenient to most stringent",

@@ -1,0 +1,139 @@
+{
+  "n_hosts": 200,
+  "variants": {
+    "margin_lt_20pct": {
+      "n_reassigned": 6,
+      "frac_reassigned": 0.03
+    },
+    "margin_lt_30pct": {
+      "n_reassigned": 29,
+      "frac_reassigned": 0.145
+    },
+    "margin_lt_50pct": {
+      "n_reassigned": 140,
+      "frac_reassigned": 0.7
+    }
+  },
+  "comparisons": [
+    {
+      "split": "phage_component",
+      "threshold_pct": 20,
+      "n_reassigned_hosts": 6,
+      "n_kl_reported_original": 16,
+      "n_kl_reported_perturbed": 16,
+      "n_kl_shared": 14,
+      "spearman_rho": 1.0,
+      "spearman_p": 0.0,
+      "max_abs_delta_roc": 0.0,
+      "n_kl_delta_gt_0.10": 0,
+      "roc_range_original": [
+        0.0,
+        1.0
+      ],
+      "roc_range_perturbed": [
+        0.125,
+        1.0
+      ]
+    },
+    {
+      "split": "phage_component",
+      "threshold_pct": 30,
+      "n_reassigned_hosts": 29,
+      "n_kl_reported_original": 16,
+      "n_kl_reported_perturbed": 17,
+      "n_kl_shared": 13,
+      "spearman_rho": 1.0,
+      "spearman_p": 0.0,
+      "max_abs_delta_roc": 0.0,
+      "n_kl_delta_gt_0.10": 0,
+      "roc_range_original": [
+        0.0,
+        1.0
+      ],
+      "roc_range_perturbed": [
+        0.125,
+        1.0
+      ]
+    },
+    {
+      "split": "phage_component",
+      "threshold_pct": 50,
+      "n_reassigned_hosts": 140,
+      "n_kl_reported_original": 16,
+      "n_kl_reported_perturbed": 19,
+      "n_kl_shared": 9,
+      "spearman_rho": 0.8991914132931392,
+      "spearman_p": 0.0009692317361499696,
+      "max_abs_delta_roc": 0.3318181818181818,
+      "n_kl_delta_gt_0.10": 4,
+      "roc_range_original": [
+        0.0,
+        1.0
+      ],
+      "roc_range_perturbed": [
+        0.0,
+        0.8333333333333334
+      ]
+    },
+    {
+      "split": "rbp_cluster",
+      "threshold_pct": 20,
+      "n_reassigned_hosts": 6,
+      "n_kl_reported_original": 36,
+      "n_kl_reported_perturbed": 36,
+      "n_kl_shared": 34,
+      "spearman_rho": 1.0,
+      "spearman_p": 0.0,
+      "max_abs_delta_roc": 0.0,
+      "n_kl_delta_gt_0.10": 0,
+      "roc_range_original": [
+        0.0357142857142857,
+        1.0
+      ],
+      "roc_range_perturbed": [
+        0.0357142857142857,
+        1.0
+      ]
+    },
+    {
+      "split": "rbp_cluster",
+      "threshold_pct": 30,
+      "n_reassigned_hosts": 29,
+      "n_kl_reported_original": 36,
+      "n_kl_reported_perturbed": 34,
+      "n_kl_shared": 29,
+      "spearman_rho": 0.9999999999999998,
+      "spearman_p": 8.376948343984933e-209,
+      "max_abs_delta_roc": 0.0,
+      "n_kl_delta_gt_0.10": 0,
+      "roc_range_original": [
+        0.0357142857142857,
+        1.0
+      ],
+      "roc_range_perturbed": [
+        0.0357142857142857,
+        1.0
+      ]
+    },
+    {
+      "split": "rbp_cluster",
+      "threshold_pct": 50,
+      "n_reassigned_hosts": 140,
+      "n_kl_reported_original": 36,
+      "n_kl_reported_perturbed": 32,
+      "n_kl_shared": 18,
+      "spearman_rho": 0.5913312693498451,
+      "spearman_p": 0.009747493195938692,
+      "max_abs_delta_roc": 0.5822510822510822,
+      "n_kl_delta_gt_0.10": 9,
+      "roc_range_original": [
+        0.0357142857142857,
+        1.0
+      ],
+      "roc_range_perturbed": [
+        0.0357142857142857,
+        1.0
+      ]
+    }
+  ]
+}

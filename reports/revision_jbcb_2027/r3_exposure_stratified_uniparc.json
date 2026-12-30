@@ -1,0 +1,207 @@
+{
+  "cutoff": "2021-09-29",
+  "n_rbp_total": 274,
+  "n_rbp_possibly_exposed": 19,
+  "n_phages_total": 105,
+  "n_phages_possibly_exposed": 10,
+  "phages_possibly_exposed": [
+    "A1n",
+    "A1p",
+    "D7a",
+    "K2064PH2",
+    "K23PH08C2",
+    "K30lambda2",
+    "K32PH164C1",
+    "K54lambda1",
+    "K65PH164",
+    "K82P1"
+  ],
+  "exposure_counts": {
+    "absent_from_uniparc": 142,
+    "present_but_after_cutoff": 113,
+    "present_before_cutoff": 11,
+    "present_date_unknown": 8
+  },
+  "stratified": [
+    {
+      "method": "esm650_xgb",
+      "split": "random_pair",
+      "exposed": {
+        "n_pairs": 615,
+        "n_pos": 54,
+        "n_phages": 10,
+        "roc_auc": 0.9087278008846638,
+        "pr_auc": 0.5495077967962948
+      },
+      "unexposed": {
+        "n_pairs": 6890,
+        "n_pos": 206,
+        "n_phages": 95,
+        "roc_auc": 0.8708824289856083,
+        "pr_auc": 0.5320137204184578
+      }
+    },
+    {
+      "method": "esm650_xgb",
+      "split": "phage_random",
+      "exposed": {
+        "n_pairs": 924,
+        "n_pos": 109,
+        "n_phages": 6,
+        "roc_auc": 0.7777902853604999,
+        "pr_auc": 0.2762179215237555
+      },
+      "unexposed": {
+        "n_pairs": 6620,
+        "n_pos": 189,
+        "n_phages": 52,
+        "roc_auc": 0.7022923027432435,
+        "pr_auc": 0.1829917176925766
+      }
+    },
+    {
+      "method": "esm650_xgb",
+      "split": "klocus_group",
+      "exposed": {
+        "n_pairs": 617,
+        "n_pos": 60,
+        "n_phages": 10,
+        "roc_auc": 0.7922501496110114,
+        "pr_auc": 0.40329254142853005
+      },
+      "unexposed": {
+        "n_pairs": 6427,
+        "n_pos": 189,
+        "n_phages": 95,
+        "roc_auc": 0.5550165312108242,
+        "pr_auc": 0.09809787111058989
+      }
+    },
+    {
+      "method": "esm650_xgb",
+      "split": "phage_component",
+      "exposed": {
+        "n_pairs": 62,
+        "n_pos": 29,
+        "n_phages": 1,
+        "roc_auc": 0.5982236154649948,
+        "pr_auc": 0.5373081453218543
+      },
+      "unexposed": {
+        "n_pairs": 2242,
+        "n_pos": 94,
+        "n_phages": 16,
+        "roc_auc": 0.6058010420381156,
+        "pr_auc": 0.05978173876161576
+      }
+    },
+    {
+      "method": "esm650_xgb",
+      "split": "rbp_cluster",
+      "exposed": {
+        "n_pairs": 372,
+        "n_pos": 27,
+        "n_phages": 5,
+        "roc_auc": 0.35856146001073536,
+        "pr_auc": 0.05394396057287157
+      },
+      "unexposed": {
+        "n_pairs": 6006,
+        "n_pos": 218,
+        "n_phages": 50,
+        "roc_auc": 0.6607878210533658,
+        "pr_auc": 0.08312947267172985
+      }
+    },
+    {
+      "method": "simple_xgb",
+      "split": "random_pair",
+      "exposed": {
+        "n_pairs": 615,
+        "n_pos": 54,
+        "n_phages": 10,
+        "roc_auc": 0.8901432626922823,
+        "pr_auc": 0.516863431053149
+      },
+      "unexposed": {
+        "n_pairs": 6890,
+        "n_pos": 206,
+        "n_phages": 95,
+        "roc_auc": 0.861555707587457,
+        "pr_auc": 0.5457344791142558
+      }
+    },
+    {
+      "method": "simple_xgb",
+      "split": "phage_random",
+      "exposed": {
+        "n_pairs": 924,
+        "n_pos": 109,
+        "n_phages": 6,
+        "roc_auc": 0.7904654696910003,
+        "pr_auc": 0.387617205848342
+      },
+      "unexposed": {
+        "n_pairs": 6620,
+        "n_pos": 189,
+        "n_phages": 52,
+        "roc_auc": 0.6390524073621571,
+        "pr_auc": 0.14793652389077022
+      }
+    },
+    {
+      "method": "simple_xgb",
+      "split": "klocus_group",
+      "exposed": {
+        "n_pairs": 617,
+        "n_pos": 60,
+        "n_phages": 10,
+        "roc_auc": 0.8122082585278277,
+        "pr_auc": 0.482881418274839
+      },
+      "unexposed": {
+        "n_pairs": 6427,
+        "n_pos": 189,
+        "n_phages": 95,
+        "roc_auc": 0.5630327689481265,
+        "pr_auc": 0.08672199529258297
+      }
+    },
+    {
+      "method": "simple_xgb",
+      "split": "phage_component",
+      "exposed": {
+        "n_pairs": 62,
+        "n_pos": 29,
+        "n_phages": 1,
+        "roc_auc": 0.45297805642633227,
+        "pr_auc": 0.4693011877696984
+      },
+      "unexposed": {
+        "n_pairs": 2242,
+        "n_pos": 94,
+        "n_phages": 16,
+        "roc_auc": 0.4301354055231982,
+        "pr_auc": 0.03377542363097005
+      }
+    },
+    {
+      "method": "simple_xgb",
+      "split": "rbp_cluster",
+      "exposed": {
+        "n_pairs": 372,
+        "n_pos": 27,
+        "n_phages": 5,
+        "roc_auc": 0.4249060654857756,
+        "pr_auc": 0.0663385040179578
+      },
+      "unexposed": {
+        "n_pairs": 6006,
+        "n_pos": 218,
+        "n_phages": 50,
+        "roc_auc": 0.5895418708748883,
+        "pr_auc": 0.04550109534235367
+      }
+    }
+  ]
+}

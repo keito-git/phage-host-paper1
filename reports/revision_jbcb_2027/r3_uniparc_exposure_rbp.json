@@ -1,0 +1,1915 @@
+{
+  "set": "rbp",
+  "n_sequences": 274,
+  "control": {
+    "accession": "P00750",
+    "uniparc_id": "UPI0000000DD4"
+  },
+  "n_present_in_uniparc": 122,
+  "n_absent": 138,
+  "n_lookup_failed": 14,
+  "records": [
+    {
+      "id": "A1a::A1a_gp2",
+      "length": 793,
+      "crc64": "CDB2111F23FD1837",
+      "found": false
+    },
+    {
+      "id": "A1a::A1a_gp6",
+      "length": 307,
+      "crc64": "260A482DE86A6FDB",
+      "found": false
+    },
+    {
+      "id": "A1a::A1a_gp14",
+      "length": 660,
+      "crc64": "BCEE75E32B50DC12",
+      "found": false
+    },
+    {
+      "id": "K52PH129C1::K52PH129C1_gp64",
+      "length": 963,
+      "crc64": "064B7264E95434AD",
+      "found": false
+    },
+    {
+      "id": "K52PH129C1::K52PH129C1_gp67",
+      "length": 1148,
+      "crc64": "18405207AECABBD7",
+      "found": true,
+      "uniparc_id": "UPI00308D769F",
+      "databases": []
+    },
+    {
+      "id": "K40PH129C1::K40PH129C1_gp52",
+      "length": 786,
+      "crc64": "C9D2C67865DE6961",
+      "found": true,
+      "uniparc_id": "UPI002B28A80C",
+      "databases": []
+    },
+    {
+      "id": "K40PH129C1::K40PH129C1_gp56",
+      "length": 931,
+      "crc64": "3F3CF665A764D916",
+      "found": false
+    },
+    {
+      "id": "K1PH164C1::K1PH164C1_gp1",
+      "length": 318,
+      "crc64": "BDE20BD23BEFF0BE",
+      "found": true,
+      "uniparc_id": "UPI0030873F81",
+      "databases": []
+    },
+    {
+      "id": "K1PH164C1::K1PH164C1_gp5",
+      "length": 786,
+      "crc64": "3E7EB874645D940C",
+      "found": true,
+      "uniparc_id": "UPI003088969B",
+      "databases": []
+    },
+    {
+      "id": "K1PH164C1::K1PH164C1_gp58",
+      "length": 651,
+      "crc64": "49206A4241809560",
+      "found": true,
+      "uniparc_id": "UPI003089FF49",
+      "databases": []
+    },
+    {
+      "id": "K46PH129::K46PH129_gp1",
+      "length": 829,
+      "crc64": "8BA8EE98D31F380E",
+      "found": false
+    },
+    {
+      "id": "K46PH129::K46PH129_gp3",
+      "length": 1256,
+      "crc64": "2CB1955CF662BEF4",
+      "found": false
+    },
+    {
+      "id": "K71PH129C1::K71PH129C1_gp4",
+      "length": 786,
+      "crc64": "113876258799D70D",
+      "found": true,
+      "uniparc_id": "UPI003091F544",
+      "databases": []
+    },
+    {
+      "id": "K71PH129C1::K71PH129C1_gp65",
+      "length": 834,
+      "crc64": "4321CF4F3B38CA27",
+      "found": false
+    },
+    {
+      "id": "K12P1_1::K12P1_1_gp9",
+      "length": 646,
+      "crc64": "9AEF3B0AC470D3A2",
+      "found": true,
+      "uniparc_id": "UPI00308D7529",
+      "databases": []
+    },
+    {
+      "id": "K12P1_1::K12P1_1_gp14",
+      "length": 792,
+      "crc64": "00D02BFB7B80B143",
+      "found": true,
+      "uniparc_id": "UPI003086EFEB",
+      "databases": []
+    },
+    {
+      "id": "A1c::A1c_gp45",
+      "length": 651,
+      "crc64": "5BD13D5942AEC0C9",
+      "found": false
+    },
+    {
+      "id": "A1c::A1c_gp53",
+      "length": 318,
+      "crc64": "BDE20BCD2BE7E0A9",
+      "found": true,
+      "uniparc_id": "UPI0029728442",
+      "databases": []
+    },
+    {
+      "id": "A1c::A1c_gp57",
+      "length": 752,
+      "crc64": "7E5AF9993BA99FDA",
+      "found": false
+    },
+    {
+      "id": "A1g::A1g_gp55",
+      "length": 318,
+      "crc64": "314EBE08E57354CC",
+      "found": false
+    },
+    {
+      "id": "A1g::A1g_gp63",
+      "length": 592,
+      "crc64": "997891436B5A808F",
+      "found": false
+    },
+    {
+      "id": "K57lambda1::K57lambda1_gp84",
+      "length": 898,
+      "crc64": "EA1F1C06E56DA70B",
+      "found": false
+    },
+    {
+      "id": "K57lambda1::K57lambda1_gp85",
+      "length": 667,
+      "crc64": "B82E62AF5525A338",
+      "found": false
+    },
+    {
+      "id": "K69PH164C2::K69PH164C2_gp20",
+      "length": 1150,
+      "crc64": "0540242D1F813D83",
+      "found": true,
+      "uniparc_id": "UPI0030870DC0",
+      "databases": []
+    },
+    {
+      "id": "K69PH164C2::K69PH164C2_gp21",
+      "length": 318,
+      "crc64": "2BC607D861CA52DB",
+      "found": true,
+      "uniparc_id": "UPI00308B62BD",
+      "databases": []
+    },
+    {
+      "id": "K69PH164C2::K69PH164C2_gp22",
+      "length": 884,
+      "crc64": "54486A7AFF9AC788",
+      "found": false
+    },
+    {
+      "id": "S8b::S8b_gp2",
+      "length": 420,
+      "crc64": "BFD185D844971FE3",
+      "found": false
+    },
+    {
+      "id": "K14PH164C1::K14PH164C1_gp72",
+      "length": 956,
+      "crc64": "3C8B2E09D84E5BFF",
+      "found": true,
+      "uniparc_id": "UPI003085715A",
+      "databases": []
+    },
+    {
+      "id": "K14PH164C1::K14PH164C1_gp76",
+      "length": 1108,
+      "crc64": "1026A611C7EB4A65",
+      "found": true,
+      "uniparc_id": "UPI00308EEC43",
+      "databases": []
+    },
+    {
+      "id": "K17alfa61::K17alfa61_gp59",
+      "length": 1234,
+      "crc64": "43E73E6C77D3A8B0",
+      "found": true,
+      "uniparc_id": "UPI002B31F28D",
+      "databases": []
+    },
+    {
+      "id": "K17alfa61::K17alfa61_gp62",
+      "length": 729,
+      "crc64": "75BEAE445A5F4F57",
+      "found": true,
+      "uniparc_id": "UPI002B313937",
+      "databases": []
+    },
+    {
+      "id": "A3c::A3c_gp48",
+      "length": 797,
+      "crc64": "D4B2A7CB1B4F4B72",
+      "found": false
+    },
+    {
+      "id": "A3c::A3c_gp53",
+      "length": 875,
+      "crc64": "4113DB661D616028",
+      "found": false
+    },
+    {
+      "id": "A3c::A3c_gp54",
+      "length": 546,
+      "crc64": "71BA5399A4B12499",
+      "found": false
+    },
+    {
+      "id": "A3a::A3a_gp2",
+      "length": 981,
+      "crc64": "A975F766EE7CD8E5",
+      "found": false
+    },
+    {
+      "id": "A3a::A3a_gp3",
+      "length": 521,
+      "crc64": "0D3A0702519E68AE",
+      "found": false
+    },
+    {
+      "id": "K21lambda1::K21lambda1_gp25",
+      "length": 749,
+      "crc64": "16F93B61BAB0B87E",
+      "found": true,
+      "uniparc_id": "UPI00308E32B9",
+      "databases": []
+    },
+    {
+      "id": "K21lambda1::K21lambda1_gp26",
+      "length": 581,
+      "crc64": "0BBD9DFD78268B1B",
+      "found": true,
+      "uniparc_id": "UPI0030884BCF",
+      "databases": []
+    },
+    {
+      "id": "K58PH129C2::K58PH129C2_gp1",
+      "length": 287,
+      "crc64": "B81BEE9DC9C4C3C3",
+      "found": false
+    },
+    {
+      "id": "K58PH129C2::K58PH129C2_gp6",
+      "length": 791,
+      "crc64": "561EE4AAB48D2CC4",
+      "found": false
+    },
+    {
+      "id": "K58PH129C2::K58PH129C2_gp55",
+      "length": 579,
+      "crc64": "C0E899AF64803F03",
+      "found": false
+    },
+    {
+      "id": "A1e::A1e_gp19",
+      "length": 584,
+      "crc64": "CF27D9279ED35D9A",
+      "found": false
+    },
+    {
+      "id": "A1e::A1e_gp27",
+      "length": 307,
+      "crc64": "29E794EC22C3D53B",
+      "found": false
+    },
+    {
+      "id": "A1e::A1e_gp31",
+      "length": 786,
+      "crc64": "786CFE2DDD80E835",
+      "found": false
+    },
+    {
+      "id": "K25PH129C1::K25PH129C1_gp9",
+      "length": 790,
+      "crc64": "CE8139EF5DA70461",
+      "found": true,
+      "uniparc_id": "UPI00308BBD61",
+      "databases": []
+    },
+    {
+      "id": "K25PH129C1::K25PH129C1_gp13",
+      "length": 793,
+      "crc64": "628ADC05F7F9670C",
+      "found": true,
+      "uniparc_id": "UPI00308CCE54",
+      "databases": []
+    },
+    {
+      "id": "P4a::P4a_gp14",
+      "length": 854,
+      "crc64": "495C88C059A5F7DB",
+      "found": false
+    },
+    {
+      "id": "P4a::P4a_gp16",
+      "length": 881,
+      "crc64": "883D0B2F973C5477",
+      "found": false
+    },
+    {
+      "id": "K18PH07C1::K18PH07C1_gp74",
+      "length": 586,
+      "crc64": "7D651DC7EA6B840F",
+      "found": false
+    },
+    {
+      "id": "K18PH07C1::K18PH07C1_gp79",
+      "length": 348,
+      "crc64": "55A2E2A086EE207E",
+      "found": false
+    },
+    {
+      "id": "K18PH07C1::K18PH07C1_gp82",
+      "length": 278,
+      "crc64": "799EFBEA4ED0A072",
+      "found": false
+    },
+    {
+      "id": "K18PH07C1::K18PH07C1_gp83",
+      "length": 252,
+      "crc64": "87F35FF9B1DE7119",
+      "found": false
+    },
+    {
+      "id": "K18PH07C1::K18PH07C1_gp84",
+      "length": 806,
+      "crc64": "ED7E385BDAD447B4",
+      "found": false
+    },
+    {
+      "id": "K18PH07C1::K18PH07C1_gp88",
+      "length": 549,
+      "crc64": "062F0BA313BEDCED",
+      "found": false
+    },
+    {
+      "id": "K18PH07C1::K18PH07C1_gp90",
+      "length": 411,
+      "crc64": "4C432B8EDE605B51",
+      "found": false
+    },
+    {
+      "id": "K18PH07C1::K18PH07C1_gp91",
+      "length": 250,
+      "crc64": "D6ECBF09EBBE43D1",
+      "found": true,
+      "uniparc_id": "UPI0021FCF7BA",
+      "databases": []
+    },
+    {
+      "id": "K2alfa62::K2alfa62_gp51",
+      "length": 897,
+      "crc64": "AD24E05031143677",
+      "found": false
+    },
+    {
+      "id": "K2alfa62::K2alfa62_gp53",
+      "length": 1267,
+      "crc64": "CA37ECAEF9B4D734",
+      "found": true,
+      "uniparc_id": "UPI00308F4F67",
+      "databases": []
+    },
+    {
+      "id": "A1b::A1b_gp37",
+      "length": 788,
+      "crc64": "F4537F5B3B274513",
+      "found": false
+    },
+    {
+      "id": "A1b::A1b_gp41",
+      "length": 318,
+      "crc64": "6484609743285E86",
+      "found": false
+    },
+    {
+      "id": "A1b::A1b_gp49",
+      "length": 600,
+      "crc64": "E1DC989148E48EF8",
+      "found": false
+    },
+    {
+      "id": "A2a_b::A2a_b_gp30",
+      "length": 770,
+      "crc64": "B88CDB794088B0DF",
+      "found": false
+    },
+    {
+      "id": "A2a_b::A2a_b_gp42",
+      "length": 328,
+      "crc64": "57818E6B447D7346",
+      "found": false
+    },
+    {
+      "id": "A2a_b::A2a_b_gp47",
+      "length": 794,
+      "crc64": "11639CEBDE7F1316",
+      "found": false
+    },
+    {
+      "id": "K7PH164C4::K7PH164C4_gp52",
+      "length": 679,
+      "crc64": "1A42BAF59A0E0E3A",
+      "found": true,
+      "uniparc_id": "UPI00308B8D1E",
+      "databases": []
+    },
+    {
+      "id": "K7PH164C4::K7PH164C4_gp55",
+      "length": 948,
+      "crc64": "7D825E65E42249A9",
+      "found": true,
+      "uniparc_id": "UPI00308599BB",
+      "databases": []
+    },
+    {
+      "id": "K7PH164C4::K7PH164C4_gp61",
+      "length": 295,
+      "crc64": "F5CD152C45C36BA2",
+      "found": true,
+      "uniparc_id": "UPI00309165F0",
+      "databases": []
+    },
+    {
+      "id": "K7PH164C4::K7PH164C4_gp62",
+      "length": 375,
+      "crc64": "0302080D605BBF66",
+      "found": true,
+      "uniparc_id": "UPI00308485C3",
+      "databases": []
+    },
+    {
+      "id": "K7PH164C4::K7PH164C4_gp73",
+      "length": 658,
+      "crc64": "459E0DCD8A2B401F",
+      "found": true,
+      "uniparc_id": "UPI003D3DB93F",
+      "databases": []
+    },
+    {
+      "id": "S10a::S10a_gp59",
+      "length": 234,
+      "crc64": "A844B675B4A84973",
+      "found": false
+    },
+    {
+      "id": "S10a::S10a_gp115",
+      "length": 657,
+      "crc64": "4EBC8B344489E20D",
+      "found": false
+    },
+    {
+      "id": "K15PH90::K15PH90_gp2",
+      "length": 684,
+      "crc64": "3A5459E05B45C141",
+      "found": true,
+      "uniparc_id": "UPI003092EE16",
+      "databases": []
+    },
+    {
+      "id": "K15PH90::K15PH90_gp3",
+      "length": 541,
+      "crc64": "24B79B6F1E939B72",
+      "found": true,
+      "uniparc_id": "UPI003085CC9C",
+      "databases": []
+    },
+    {
+      "id": "K15PH90::K15PH90_gp62",
+      "length": 786,
+      "crc64": "03E55684E6F1D290",
+      "found": true,
+      "uniparc_id": "UPI002059EF2C",
+      "databases": []
+    },
+    {
+      "id": "M12a::M12a_gp30",
+      "length": 285,
+      "crc64": "205F3A35BF823715",
+      "found": true,
+      "uniparc_id": "UPI00232BD7AF",
+      "databases": []
+    },
+    {
+      "id": "M12a::M12a_gp35",
+      "length": 822,
+      "crc64": "F80F33EEAE717C12",
+      "found": true,
+      "uniparc_id": "UPI00232DCF6D",
+      "databases": []
+    },
+    {
+      "id": "A3d::A3d_gp40",
+      "length": 791,
+      "crc64": "A31581CD276CCC6C",
+      "found": false
+    },
+    {
+      "id": "A3d::A3d_gp45",
+      "length": 984,
+      "crc64": "F5E8DB9692C75846",
+      "found": false
+    },
+    {
+      "id": "A3d::A3d_gp46",
+      "length": 547,
+      "crc64": "10CB0009B8BF0DAC",
+      "found": false
+    },
+    {
+      "id": "S6a::S6a_gp48",
+      "length": 675,
+      "crc64": "E8360282DAFD1825",
+      "found": false
+    },
+    {
+      "id": "S6a::S6a_gp49",
+      "length": 748,
+      "crc64": "1EF662F8DA53C4E2",
+      "found": false
+    },
+    {
+      "id": "K17alfa62::K17alfa62_gp87",
+      "length": 214,
+      "crc64": "133C2B25882CED12",
+      "found": false
+    },
+    {
+      "id": "K17alfa62::K17alfa62_gp88",
+      "length": 764,
+      "crc64": "42651B7F389ED046",
+      "found": false
+    },
+    {
+      "id": "K17alfa62::K17alfa62_gp90",
+      "length": 696,
+      "crc64": "54BB748AA08831B0",
+      "found": false
+    },
+    {
+      "id": "K29PH164C1::K29PH164C1_gp63",
+      "length": 219,
+      "crc64": "5AB8F0348411D837",
+      "found": true,
+      "uniparc_id": "UPI002B2AD3D6",
+      "databases": []
+    },
+    {
+      "id": "K29PH164C1::K29PH164C1_gp75",
+      "length": 632,
+      "crc64": "0A730BAB87D46C4C",
+      "found": false
+    },
+    {
+      "id": "A1d::A1d_gp9",
+      "length": 827,
+      "crc64": "C0B6F45E05578753",
+      "found": false
+    },
+    {
+      "id": "A1d::A1d_gp13",
+      "length": 786,
+      "crc64": "5F94B67F17082870",
+      "found": false
+    },
+    {
+      "id": "K53PH164C2::K53PH164C2_gp77",
+      "length": 852,
+      "crc64": "914FAD243F00B5D8",
+      "found": false
+    },
+    {
+      "id": "K53PH164C2::K53PH164C2_gp79",
+      "length": 1232,
+      "crc64": "739F02AE595AC367",
+      "found": true,
+      "uniparc_id": "UPI003093A1AE",
+      "databases": []
+    },
+    {
+      "id": "K34PH164::K34PH164_gp6",
+      "length": 420,
+      "crc64": "AEBA83AFCA8DA55A",
+      "found": true,
+      "uniparc_id": "UPI00308CEE19",
+      "databases": []
+    },
+    {
+      "id": "S8a::S8a_gp15",
+      "length": 380,
+      "crc64": "9A08E3BA0ECCCAD6",
+      "found": false
+    },
+    {
+      "id": "K33PH14C2::K33PH14C2_gp1",
+      "length": 984,
+      "crc64": "09DF1A62B7B76706",
+      "found": false
+    },
+    {
+      "id": "K33PH14C2::K33PH14C2_gp84",
+      "length": 882,
+      "crc64": "39883F9DE1B4D360",
+      "found": false
+    },
+    {
+      "id": "S8c::S8c_gp1",
+      "length": 1202,
+      "crc64": "43C2E706FD5D0F56",
+      "found": false
+    },
+    {
+      "id": "S8c::S8c_gp2",
+      "length": 414,
+      "crc64": "269D95E77178C94A",
+      "found": false
+    },
+    {
+      "id": "K62PH164C2::K62PH164C2_gp68",
+      "length": 219,
+      "crc64": "5AB59D514B797A37",
+      "found": true,
+      "uniparc_id": "UPI002B2CAFA3",
+      "databases": []
+    },
+    {
+      "id": "K62PH164C2::K62PH164C2_gp80",
+      "length": 634,
+      "crc64": "C2080E3F16D5F24F",
+      "found": false
+    },
+    {
+      "id": "P4b::P4b_gp29",
+      "length": 881,
+      "crc64": "FEEA02480E4563CE",
+      "found": false
+    },
+    {
+      "id": "P4b::P4b_gp31",
+      "length": 854,
+      "crc64": "BDBA12672BED682E",
+      "found": false
+    },
+    {
+      "id": "K6PH25C3::K6PH25C3_gp20",
+      "length": 1234,
+      "crc64": "969E102BBAF6D590",
+      "found": true,
+      "uniparc_id": "UPI00308A04A3",
+      "databases": []
+    },
+    {
+      "id": "K6PH25C3::K6PH25C3_gp22",
+      "length": 870,
+      "crc64": "FFB4A55E8D4D5D09",
+      "found": true,
+      "uniparc_id": "UPI003088605D",
+      "databases": []
+    },
+    {
+      "id": "A1f::A1f_gp19",
+      "length": 584,
+      "crc64": "CF27D9279ED35D9A",
+      "found": false
+    },
+    {
+      "id": "A1f::A1f_gp27",
+      "length": 307,
+      "crc64": "29E794EC22C3D53B",
+      "found": false
+    },
+    {
+      "id": "A1f::A1f_gp31",
+      "length": 786,
+      "crc64": "786CFE2DDD80E835",
+      "found": false
+    },
+    {
+      "id": "K9PH25C2::K9PH25C2_gp3",
+      "length": 617,
+      "crc64": "8238B72E69A42BCB",
+      "found": true,
+      "uniparc_id": "UPI00308CA1EC",
+      "databases": []
+    },
+    {
+      "id": "K9PH25C2::K9PH25C2_gp4",
+      "length": 748,
+      "crc64": "1EF97E3212D33BA4",
+      "found": true,
+      "uniparc_id": "UPI0030901EAD",
+      "databases": []
+    },
+    {
+      "id": "A3b::A3b_gp17",
+      "length": 791,
+      "crc64": "D14F7352E555A488",
+      "found": true,
+      "uniparc_id": "UPI0035D3D789",
+      "databases": []
+    },
+    {
+      "id": "A3b::A3b_gp22",
+      "length": 792,
+      "crc64": "A99F5046422CDFDA",
+      "found": false
+    },
+    {
+      "id": "A3b::A3b_gp23",
+      "length": 522,
+      "crc64": "85088DA59B2E6115",
+      "found": false
+    },
+    {
+      "id": "M5a::M5a_gp201",
+      "length": 635,
+      "crc64": "8206500EEF309739",
+      "found": false
+    },
+    {
+      "id": "M5a::M5a_gp203",
+      "length": 275,
+      "crc64": "121C66F76F0F1097",
+      "found": true,
+      "uniparc_id": "UPI003D51C6EB",
+      "databases": []
+    },
+    {
+      "id": "M5a::M5a_gp206",
+      "length": 345,
+      "crc64": "0D04CD6DE3D99F4D",
+      "found": false
+    },
+    {
+      "id": "M5a::M5a_gp211",
+      "length": 586,
+      "crc64": "EDD6DF8FA337022B",
+      "found": false
+    },
+    {
+      "id": "A1q::A1q_gp15",
+      "length": 317,
+      "crc64": "C00090CF1E5B5A60",
+      "found": false
+    },
+    {
+      "id": "A1q::A1q_gp24",
+      "length": 791,
+      "crc64": "F02E3C003F0B6AFD",
+      "found": false
+    },
+    {
+      "id": "A1q::A1q_gp28",
+      "length": 786,
+      "crc64": "A672AD5000776989",
+      "found": false
+    },
+    {
+      "id": "S13f::S13f_gp1",
+      "length": 452,
+      "crc64": "57B242897C5F72A0",
+      "found": false
+    },
+    {
+      "id": "S13f::S13f_gp30",
+      "length": 326,
+      "crc64": "A30898C6F7986152",
+      "found": false
+    },
+    {
+      "id": "S13f::S13f_gp95",
+      "length": 216,
+      "crc64": "EAE526DA21910496",
+      "found": false
+    },
+    {
+      "id": "A1j::A1j_gp3",
+      "length": 786,
+      "crc64": "FB31F5E9A79A8417",
+      "found": false
+    },
+    {
+      "id": "A1j::A1j_gp49",
+      "length": 756,
+      "crc64": "DA5B07CABB576A3B",
+      "found": false
+    },
+    {
+      "id": "A1j::A1j_gp58",
+      "length": 798,
+      "crc64": "DF7377D0B79DE494",
+      "found": false
+    },
+    {
+      "id": "K45PH128C2::K45PH128C2_gp123",
+      "length": 586,
+      "crc64": "F384F16E7391AA21",
+      "found": false
+    },
+    {
+      "id": "K45PH128C2::K45PH128C2_gp128",
+      "length": 348,
+      "crc64": "6093DA562E347836",
+      "found": false
+    },
+    {
+      "id": "K45PH128C2::K45PH128C2_gp131",
+      "length": 277,
+      "crc64": "0F242BAC1E6FC6D7",
+      "found": false
+    },
+    {
+      "id": "K45PH128C2::K45PH128C2_gp132",
+      "length": 1131,
+      "crc64": "73C82540792CD215",
+      "found": false
+    },
+    {
+      "id": "K45PH128C2::K45PH128C2_gp134",
+      "length": 616,
+      "crc64": "B1F0C2CDE36FE71A",
+      "found": false
+    },
+    {
+      "id": "K45PH128C2::K45PH128C2_gp137",
+      "length": 250,
+      "crc64": "D6ECBF09EBBE43D1",
+      "found": true,
+      "uniparc_id": "UPI0021FCF7BA",
+      "databases": []
+    },
+    {
+      "id": "S13d::S13d_gp66",
+      "length": 902,
+      "crc64": "9EC4641B5D719999",
+      "found": true,
+      "uniparc_id": "UPI00233EE02C",
+      "databases": []
+    },
+    {
+      "id": "A1h::A1h_gp9",
+      "length": 786,
+      "crc64": "EAEAB57E6A63DF71",
+      "found": false
+    },
+    {
+      "id": "A1h::A1h_gp13",
+      "length": 848,
+      "crc64": "FC2F53F7C20F01D7",
+      "found": false
+    },
+    {
+      "id": "A1h::A1h_gp21",
+      "length": 577,
+      "crc64": "4621B9C9CAF14F8E",
+      "found": null,
+      "error": "lookup failed after retries"
+    },
+    {
+      "id": "K2PH164C2::K2PH164C2_gp55",
+      "length": 1234,
+      "crc64": "49CF0DCAA58D90A0",
+      "found": null,
+      "error": "lookup failed after retries"
+    },
+    {
+      "id": "K2PH164C2::K2PH164C2_gp59",
+      "length": 763,
+      "crc64": "ABD997A9EE577528",
+      "found": null,
+      "error": "lookup failed after retries"
+    },
+    {
+      "id": "K72PH164C2::K72PH164C2_gp57",
+      "length": 784,
+      "crc64": "B16EF41C84C81321",
+      "found": null,
+      "error": "lookup failed after retries"
+    },
+    {
+      "id": "K72PH164C2::K72PH164C2_gp61",
+      "length": 724,
+      "crc64": "483FB0EBD6908694",
+      "found": null,
+      "error": "lookup failed after retries"
+    },
+    {
+      "id": "K48PH164C1::K48PH164C1_gp18",
+      "length": 521,
+      "crc64": "0F7750A7B2982191",
+      "found": null,
+      "error": "lookup failed after retries"
+    },
+    {
+      "id": "K48PH164C1::K48PH164C1_gp19",
+      "length": 763,
+      "crc64": "8A1326B37338AFE2",
+      "found": null,
+      "error": "lookup failed after retries"
+    },
+    {
+      "id": "K48PH164C1::K48PH164C1_gp25",
+      "length": 791,
+      "crc64": "35B70A94F4DEDD2F",
+      "found": null,
+      "error": "lookup failed after retries"
+    },
+    {
+      "id": "K28PH129::K28PH129_gp13",
+      "length": 1148,
+      "crc64": "9BB10C4C250A6B90",
+      "found": true,
+      "uniparc_id": "UPI002B2D3194",
+      "databases": []
+    },
+    {
+      "id": "K28PH129::K28PH129_gp16",
+      "length": 973,
+      "crc64": "2FB5343685058EAA",
+      "found": true,
+      "uniparc_id": "UPI002B30F46A",
+      "databases": []
+    },
+    {
+      "id": "D7a::D7a_gp45",
+      "length": 1232,
+      "crc64": "AB6DBB9C0E57A186",
+      "found": true,
+      "uniparc_id": "UPI00474D5D45",
+      "databases": []
+    },
+    {
+      "id": "D7a::D7a_gp48",
+      "length": 917,
+      "crc64": "F66E664E7AA9BA21",
+      "found": true,
+      "uniparc_id": "UPI000F6C6D3A",
+      "databases": []
+    },
+    {
+      "id": "K54lambda2::K54lambda2_gp60",
+      "length": 719,
+      "crc64": "0CE3CE4DFB170469",
+      "found": false
+    },
+    {
+      "id": "K54lambda2::K54lambda2_gp63",
+      "length": 1233,
+      "crc64": "7A1CDC72154F2857",
+      "found": true,
+      "uniparc_id": "UPI00308D9445",
+      "databases": []
+    },
+    {
+      "id": "K23PH08C2::K23PH08C2_gp99",
+      "length": 586,
+      "crc64": "89326943142A4D15",
+      "found": true,
+      "uniparc_id": "UPI0018A4A8B5",
+      "databases": []
+    },
+    {
+      "id": "K23PH08C2::K23PH08C2_gp104",
+      "length": 348,
+      "crc64": "0AC1336CF13FD742",
+      "found": true,
+      "uniparc_id": "UPI000F70D951",
+      "databases": []
+    },
+    {
+      "id": "K23PH08C2::K23PH08C2_gp107",
+      "length": 275,
+      "crc64": "B73B97F81A3A1814",
+      "found": true,
+      "uniparc_id": "UPI0007208ECA",
+      "databases": []
+    },
+    {
+      "id": "K23PH08C2::K23PH08C2_gp109",
+      "length": 275,
+      "crc64": "F2B795EB53727519",
+      "found": false
+    },
+    {
+      "id": "K23PH08C2::K23PH08C2_gp110",
+      "length": 1092,
+      "crc64": "4B65879B8F10FEFF",
+      "found": false
+    },
+    {
+      "id": "K23PH08C2::K23PH08C2_gp112",
+      "length": 607,
+      "crc64": "FC6C634037C9A230",
+      "found": false
+    },
+    {
+      "id": "A2a::A2a_gp7",
+      "length": 328,
+      "crc64": "9028F3E4E13E5D1F",
+      "found": false
+    },
+    {
+      "id": "A2a::A2a_gp12",
+      "length": 794,
+      "crc64": "52BAA8C2079FAAEE",
+      "found": false
+    },
+    {
+      "id": "A2a::A2a_gp61",
+      "length": 770,
+      "crc64": "0781D0ACBBD2A6DB",
+      "found": false
+    },
+    {
+      "id": "A1l::A1l_gp1",
+      "length": 445,
+      "crc64": "FD894E6E58495515",
+      "found": false
+    },
+    {
+      "id": "A1l::A1l_gp5",
+      "length": 786,
+      "crc64": "191B8FDC1B4E4583",
+      "found": false
+    },
+    {
+      "id": "A1n::A1n_gp59",
+      "length": 752,
+      "crc64": "951032B51E14F887",
+      "found": true,
+      "uniparc_id": "UPI0013184DE7",
+      "databases": []
+    },
+    {
+      "id": "A1n::A1n_gp63",
+      "length": 755,
+      "crc64": "0B92FCEB4572CC18",
+      "found": false
+    },
+    {
+      "id": "S13b::S13b_gp65",
+      "length": 799,
+      "crc64": "EA8A8B4DF3F62CA5",
+      "found": true,
+      "uniparc_id": "UPI00233EA53F",
+      "databases": []
+    },
+    {
+      "id": "K10PH82C1::K10PH82C1_gp45",
+      "length": 512,
+      "crc64": "2B4E25166AC99E40",
+      "found": true,
+      "uniparc_id": "UPI002B2AC53A",
+      "databases": []
+    },
+    {
+      "id": "K10PH82C1::K10PH82C1_gp46",
+      "length": 913,
+      "crc64": "A26CA0166CE4EEE3",
+      "found": true,
+      "uniparc_id": "UPI002B2BCC4D",
+      "databases": []
+    },
+    {
+      "id": "K63PH128::K63PH128_gp43",
+      "length": 873,
+      "crc64": "6C64E85051F4601D",
+      "found": false
+    },
+    {
+      "id": "K63PH128::K63PH128_gp44",
+      "length": 1233,
+      "crc64": "59DA7B0E5C32A0F5",
+      "found": true,
+      "uniparc_id": "UPI00308B1A94",
+      "databases": []
+    },
+    {
+      "id": "D7c::D7c_gp10",
+      "length": 732,
+      "crc64": "B271472C70653F6F",
+      "found": false
+    },
+    {
+      "id": "D7c::D7c_gp13",
+      "length": 1267,
+      "crc64": "0366D16167F46846",
+      "found": true,
+      "uniparc_id": "UPI00474D7401",
+      "databases": []
+    },
+    {
+      "id": "K74PH129C2::K74PH129C2_gp5",
+      "length": 791,
+      "crc64": "CDBFE745141324CC",
+      "found": true,
+      "uniparc_id": "UPI003084EE2C",
+      "databases": []
+    },
+    {
+      "id": "K74PH129C2::K74PH129C2_gp10",
+      "length": 808,
+      "crc64": "ADB8FEC876CA6BA3",
+      "found": true,
+      "uniparc_id": "UPI003090F120",
+      "databases": []
+    },
+    {
+      "id": "K74PH129C2::K74PH129C2_gp11",
+      "length": 521,
+      "crc64": "F51913829E42F7F4",
+      "found": true,
+      "uniparc_id": "UPI0030867382",
+      "databases": []
+    },
+    {
+      "id": "K39PH122C2::K39PH122C2_gp48",
+      "length": 786,
+      "crc64": "1735BE87A1A5BD1F",
+      "found": true,
+      "uniparc_id": "UPI00308BA2B8",
+      "databases": []
+    },
+    {
+      "id": "K39PH122C2::K39PH122C2_gp52",
+      "length": 791,
+      "crc64": "41E0FCF6A2519951",
+      "found": true,
+      "uniparc_id": "UPI00308FDEFE",
+      "databases": []
+    },
+    {
+      "id": "K39PH122C2::K39PH122C2_gp61",
+      "length": 667,
+      "crc64": "6FDB404DAD114FD2",
+      "found": true,
+      "uniparc_id": "UPI003085C0BC",
+      "databases": []
+    },
+    {
+      "id": "K30lambda2::K30lambda2_gp154",
+      "length": 681,
+      "crc64": "E7F25C1C804935DE",
+      "found": true,
+      "uniparc_id": "UPI00309307C5",
+      "databases": []
+    },
+    {
+      "id": "K30lambda2::K30lambda2_gp157",
+      "length": 948,
+      "crc64": "CFAA58B9789D193A",
+      "found": true,
+      "uniparc_id": "UPI0030937F3D",
+      "databases": []
+    },
+    {
+      "id": "K30lambda2::K30lambda2_gp163",
+      "length": 295,
+      "crc64": "13139BB10E0FCEB5",
+      "found": true,
+      "uniparc_id": "UPI001AF76FE9",
+      "databases": []
+    },
+    {
+      "id": "K30lambda2::K30lambda2_gp164",
+      "length": 375,
+      "crc64": "31CDE07EF06686BE",
+      "found": true,
+      "uniparc_id": "UPI001AF5AA24",
+      "databases": []
+    },
+    {
+      "id": "K30lambda2::K30lambda2_gp175",
+      "length": 658,
+      "crc64": "5B27CFC9738A157A",
+      "found": true,
+      "uniparc_id": "UPI00308FECC8",
+      "databases": []
+    },
+    {
+      "id": "K8PH128::K8PH128_gp41",
+      "length": 791,
+      "crc64": "1B811B79D12B0EA2",
+      "found": true,
+      "uniparc_id": "UPI003089F08F",
+      "databases": []
+    },
+    {
+      "id": "K8PH128::K8PH128_gp46",
+      "length": 749,
+      "crc64": "3EDFE8193E86F245",
+      "found": true,
+      "uniparc_id": "UPI0030936760",
+      "databases": []
+    },
+    {
+      "id": "K8PH128::K8PH128_gp47",
+      "length": 556,
+      "crc64": "CDF37DC5D7A74A12",
+      "found": true,
+      "uniparc_id": "UPI00308EE5A9",
+      "databases": []
+    },
+    {
+      "id": "A1i::A1i_gp40",
+      "length": 786,
+      "crc64": "8BE20C371FB712DB",
+      "found": false
+    },
+    {
+      "id": "A1i::A1i_gp44",
+      "length": 848,
+      "crc64": "E4ADFB1962B98B1F",
+      "found": false
+    },
+    {
+      "id": "A1i::A1i_gp52",
+      "length": 756,
+      "crc64": "C72B915B8EA3D224",
+      "found": false
+    },
+    {
+      "id": "K35PH164C3::K35PH164C3_gp40",
+      "length": 791,
+      "crc64": "50385ED5D0D9C84B",
+      "found": false
+    },
+    {
+      "id": "K35PH164C3::K35PH164C3_gp45",
+      "length": 856,
+      "crc64": "7A69E67E9F8463D9",
+      "found": true,
+      "uniparc_id": "UPI003091B9E9",
+      "databases": []
+    },
+    {
+      "id": "S13e::S13e_gp23",
+      "length": 772,
+      "crc64": "C4B968B4DDC61C3C",
+      "found": true,
+      "uniparc_id": "UPI00233EBFFD",
+      "databases": []
+    },
+    {
+      "id": "A1r::A1r_gp12",
+      "length": 780,
+      "crc64": "61F53D0FC33C24F2",
+      "found": false
+    },
+    {
+      "id": "A1r::A1r_gp16",
+      "length": 786,
+      "crc64": "A672AD5000776989",
+      "found": false
+    },
+    {
+      "id": "K56PH164C1::K56PH164C1_gp3",
+      "length": 792,
+      "crc64": "60474D306700C957",
+      "found": true,
+      "uniparc_id": "UPI003093D759",
+      "databases": []
+    },
+    {
+      "id": "K56PH164C1::K56PH164C1_gp4",
+      "length": 678,
+      "crc64": "F0FA981FAE0A4F1A",
+      "found": true,
+      "uniparc_id": "UPI003088A31C",
+      "databases": []
+    },
+    {
+      "id": "K56PH164C1::K56PH164C1_gp50",
+      "length": 791,
+      "crc64": "38AC345AA073003E",
+      "found": true,
+      "uniparc_id": "UPI0030866202",
+      "databases": []
+    },
+    {
+      "id": "K13PH07C1S::K13PH07C1S_gp2",
+      "length": 328,
+      "crc64": "B8CD64B3F39B4424",
+      "found": true,
+      "uniparc_id": "UPI003089149D",
+      "databases": []
+    },
+    {
+      "id": "K13PH07C1S::K13PH07C1S_gp14",
+      "length": 640,
+      "crc64": "2C5D4F3D83EC170F",
+      "found": false
+    },
+    {
+      "id": "K13PH07C1S::K13PH07C1S_gp15",
+      "length": 575,
+      "crc64": "1BB332074E0FA2C4",
+      "found": false
+    },
+    {
+      "id": "K13PH07C1S::K13PH07C1S_gp63",
+      "length": 794,
+      "crc64": "949B60355ABB028C",
+      "found": true,
+      "uniparc_id": "UPI003090C65F",
+      "databases": []
+    },
+    {
+      "id": "K66PH128C1::K66PH128C1_gp55",
+      "length": 786,
+      "crc64": "759F7E8DD5EC6D8C",
+      "found": true,
+      "uniparc_id": "UPI002B315BD9",
+      "databases": []
+    },
+    {
+      "id": "K66PH128C1::K66PH128C1_gp59",
+      "length": 779,
+      "crc64": "AFD3F6A3B4DB2ADF",
+      "found": true,
+      "uniparc_id": "UPI002B302233",
+      "databases": []
+    },
+    {
+      "id": "K51PH129C1::K51PH129C1_gp55",
+      "length": 787,
+      "crc64": "5B822A35E0C74E7F",
+      "found": true,
+      "uniparc_id": "UPI00308A324B",
+      "databases": []
+    },
+    {
+      "id": "K51PH129C1::K51PH129C1_gp63",
+      "length": 347,
+      "crc64": "EEB486FCC6F360A0",
+      "found": true,
+      "uniparc_id": "UPI00308A7DA4",
+      "databases": []
+    },
+    {
+      "id": "K51PH129C1::K51PH129C1_gp67",
+      "length": 352,
+      "crc64": "F4002CE78096A477",
+      "found": false
+    },
+    {
+      "id": "K11PH164C1::K11PH164C1_gp45",
+      "length": 791,
+      "crc64": "6D53EAF1EAF1CE6F",
+      "found": true,
+      "uniparc_id": "UPI003089FE8C",
+      "databases": []
+    },
+    {
+      "id": "K11PH164C1::K11PH164C1_gp50",
+      "length": 875,
+      "crc64": "8D6A70E7ACE75650",
+      "found": true,
+      "uniparc_id": "UPI00308BFEC8",
+      "databases": []
+    },
+    {
+      "id": "K11PH164C1::K11PH164C1_gp51",
+      "length": 570,
+      "crc64": "02EB17925EF0103A",
+      "found": true,
+      "uniparc_id": "UPI003093B26B",
+      "databases": []
+    },
+    {
+      "id": "M5b::M5b_gp83",
+      "length": 586,
+      "crc64": "B9C2B2919C5788FD",
+      "found": false
+    },
+    {
+      "id": "M5b::M5b_gp88",
+      "length": 348,
+      "crc64": "65C3D9B5A3ECF35D",
+      "found": false
+    },
+    {
+      "id": "M5b::M5b_gp92",
+      "length": 275,
+      "crc64": "4EB3B8950593E0F3",
+      "found": false
+    },
+    {
+      "id": "M5b::M5b_gp93",
+      "length": 251,
+      "crc64": "1B7F33664F601B0B",
+      "found": false
+    },
+    {
+      "id": "M5b::M5b_gp94",
+      "length": 522,
+      "crc64": "76A9621AF3EC310B",
+      "found": false
+    },
+    {
+      "id": "M5b::M5b_gp97",
+      "length": 573,
+      "crc64": "AE3AD4D7D0D2854E",
+      "found": false
+    },
+    {
+      "id": "M5b::M5b_gp98",
+      "length": 547,
+      "crc64": "AF1AC7B0BE418ECD",
+      "found": false
+    },
+    {
+      "id": "K43PH164C1::K43PH164C1_gp2",
+      "length": 818,
+      "crc64": "A499EFC8F6DE8148",
+      "found": true,
+      "uniparc_id": "UPI00308A04A0",
+      "databases": []
+    },
+    {
+      "id": "K43PH164C1::K43PH164C1_gp3",
+      "length": 612,
+      "crc64": "B23D868266A57CF7",
+      "found": true,
+      "uniparc_id": "UPI00308F14F8",
+      "databases": []
+    },
+    {
+      "id": "K43PH164C1::K43PH164C1_gp47",
+      "length": 791,
+      "crc64": "1F74F59430D44B31",
+      "found": true,
+      "uniparc_id": "UPI00308E27D9",
+      "databases": []
+    },
+    {
+      "id": "S11a::S11a_gp41",
+      "length": 633,
+      "crc64": "F5158268A546EE5E",
+      "found": true,
+      "uniparc_id": "UPI0022DCDB06",
+      "databases": []
+    },
+    {
+      "id": "S11a::S11a_gp42",
+      "length": 861,
+      "crc64": "A8AF95D23ADAC534",
+      "found": true,
+      "uniparc_id": "UPI0022DCDAA4",
+      "databases": []
+    },
+    {
+      "id": "K16PH164C3::K16PH164C3_gp53",
+      "length": 875,
+      "crc64": "21E870FA9044DC2D",
+      "found": true,
+      "uniparc_id": "UPI00308F2551",
+      "databases": []
+    },
+    {
+      "id": "K16PH164C3::K16PH164C3_gp58",
+      "length": 791,
+      "crc64": "BF7B2506E8954B13",
+      "found": false
+    },
+    {
+      "id": "K27PH129C1::K27PH129C1_gp48",
+      "length": 1242,
+      "crc64": "A01811F1BA8CB305",
+      "found": false
+    },
+    {
+      "id": "K2PH164C1::K2PH164C1_gp30",
+      "length": 897,
+      "crc64": "B77529E4EAADBF90",
+      "found": false
+    },
+    {
+      "id": "K2PH164C1::K2PH164C1_gp32",
+      "length": 1266,
+      "crc64": "CD506D0E2C41C44A",
+      "found": true,
+      "uniparc_id": "UPI0030937C46",
+      "databases": []
+    },
+    {
+      "id": "A1k::A1k_gp20",
+      "length": 780,
+      "crc64": "582FFC82501639E7",
+      "found": false
+    },
+    {
+      "id": "A1k::A1k_gp24",
+      "length": 786,
+      "crc64": "C92F02AE66360709",
+      "found": false
+    },
+    {
+      "id": "K32PH164C1::K32PH164C1_gp3",
+      "length": 680,
+      "crc64": "D14A8B9937008EBF",
+      "found": true,
+      "uniparc_id": "UPI003092F093",
+      "databases": []
+    },
+    {
+      "id": "K32PH164C1::K32PH164C1_gp179",
+      "length": 658,
+      "crc64": "948BA359909868E8",
+      "found": false
+    },
+    {
+      "id": "K32PH164C1::K32PH164C1_gp190",
+      "length": 375,
+      "crc64": "76B1A927931805EA",
+      "found": true,
+      "uniparc_id": "UPI00308F4CF3",
+      "databases": []
+    },
+    {
+      "id": "K32PH164C1::K32PH164C1_gp191",
+      "length": 295,
+      "crc64": "5177C0E2D87B9D63",
+      "found": true,
+      "uniparc_id": "UPI0011C00732",
+      "databases": []
+    },
+    {
+      "id": "K32PH164C1::K32PH164C1_gp197",
+      "length": 948,
+      "crc64": "0CEB650DFD095935",
+      "found": true,
+      "uniparc_id": "UPI00308B2FE6",
+      "databases": []
+    },
+    {
+      "id": "A1p::A1p_gp66",
+      "length": 752,
+      "crc64": "951032B51E14F887",
+      "found": true,
+      "uniparc_id": "UPI0013184DE7",
+      "databases": []
+    },
+    {
+      "id": "A1p::A1p_gp70",
+      "length": 733,
+      "crc64": "8F3E81E339900BEF",
+      "found": false
+    },
+    {
+      "id": "K60PH164C1::K60PH164C1_gp63",
+      "length": 707,
+      "crc64": "FA9269EB82308472",
+      "found": false
+    },
+    {
+      "id": "K60PH164C1::K60PH164C1_gp65",
+      "length": 901,
+      "crc64": "F77B279A55A099D5",
+      "found": false
+    },
+    {
+      "id": "A2b::A2b_gp16",
+      "length": 770,
+      "crc64": "A7DBAA27B50DF3C1",
+      "found": false
+    },
+    {
+      "id": "A2b::A2b_gp28",
+      "length": 328,
+      "crc64": "A7CC7C30DA509F36",
+      "found": false
+    },
+    {
+      "id": "A2b::A2b_gp33",
+      "length": 794,
+      "crc64": "04A3A29B5C2C6EA2",
+      "found": false
+    },
+    {
+      "id": "S13c::S13c_gp60",
+      "length": 1240,
+      "crc64": "170F318C39537BCD",
+      "found": true,
+      "uniparc_id": "UPI00233F53A0",
+      "databases": []
+    },
+    {
+      "id": "A1o::A1o_gp49",
+      "length": 786,
+      "crc64": "988E372903CD7184",
+      "found": false
+    },
+    {
+      "id": "A1o::A1o_gp53",
+      "length": 780,
+      "crc64": "EF018DD2751550F0",
+      "found": false
+    },
+    {
+      "id": "K50PH164C1::K50PH164C1_gp20",
+      "length": 215,
+      "crc64": "999A094DE013B984",
+      "found": true,
+      "uniparc_id": "UPI003093CD83",
+      "databases": []
+    },
+    {
+      "id": "K50PH164C1::K50PH164C1_gp28",
+      "length": 1470,
+      "crc64": "D4F9F2F0D5E1632B",
+      "found": true,
+      "uniparc_id": "UPI003089C029",
+      "databases": []
+    },
+    {
+      "id": "K50PH164C1::K50PH164C1_gp36",
+      "length": 1314,
+      "crc64": "AE849A2B3320B305",
+      "found": true,
+      "uniparc_id": "UPI003092C72A",
+      "databases": []
+    },
+    {
+      "id": "D7b::D7b_gp49",
+      "length": 783,
+      "crc64": "854E8C0834947EE7",
+      "found": false
+    },
+    {
+      "id": "D7b::D7b_gp52",
+      "length": 1234,
+      "crc64": "D6B2D1E617B6294A",
+      "found": true,
+      "uniparc_id": "UPI00474B5F50",
+      "databases": []
+    },
+    {
+      "id": "K54lambda1::K54lambda1_gp89",
+      "length": 586,
+      "crc64": "89326943142A4D15",
+      "found": true,
+      "uniparc_id": "UPI0018A4A8B5",
+      "databases": []
+    },
+    {
+      "id": "K54lambda1::K54lambda1_gp94",
+      "length": 348,
+      "crc64": "0AC1336CF13FD742",
+      "found": true,
+      "uniparc_id": "UPI000F70D951",
+      "databases": []
+    },
+    {
+      "id": "K54lambda1::K54lambda1_gp97",
+      "length": 275,
+      "crc64": "B73B97E61BDA1814",
+      "found": true,
+      "uniparc_id": "UPI003D443B0D",
+      "databases": []
+    },
+    {
+      "id": "K54lambda1::K54lambda1_gp99",
+      "length": 275,
+      "crc64": "842BA5223F7E4461",
+      "found": true,
+      "uniparc_id": "UPI003D5A12D1",
+      "databases": []
+    },
+    {
+      "id": "K54lambda1::K54lambda1_gp100",
+      "length": 1092,
+      "crc64": "798E667733F82FB3",
+      "found": false
+    },
+    {
+      "id": "K54lambda1::K54lambda1_gp103",
+      "length": 632,
+      "crc64": "E012341FF05562F2",
+      "found": false
+    },
+    {
+      "id": "K61PH164C1::K61PH164C1_gp31",
+      "length": 650,
+      "crc64": "E33B50ED88A9DC71",
+      "found": true,
+      "uniparc_id": "UPI00308EB447",
+      "databases": []
+    },
+    {
+      "id": "K61PH164C1::K61PH164C1_gp32",
+      "length": 533,
+      "crc64": "00C151840C81417C",
+      "found": true,
+      "uniparc_id": "UPI00308D6993",
+      "databases": []
+    },
+    {
+      "id": "K61PH164C1::K61PH164C1_gp43",
+      "length": 328,
+      "crc64": "E3CBA744FF4D2FD3",
+      "found": true,
+      "uniparc_id": "UPI0030869C38",
+      "databases": []
+    },
+    {
+      "id": "K61PH164C1::K61PH164C1_gp48",
+      "length": 794,
+      "crc64": "D7E3378507475B73",
+      "found": true,
+      "uniparc_id": "UPI00308AE523",
+      "databases": []
+    },
+    {
+      "id": "S9a::S9a_gp91",
+      "length": 260,
+      "crc64": "AAB5440FF4BD23CF",
+      "found": true,
+      "uniparc_id": "UPI0022001E45",
+      "databases": []
+    },
+    {
+      "id": "S13a::S13a_gp41",
+      "length": 1240,
+      "crc64": "E112CC3751B37B11",
+      "found": true,
+      "uniparc_id": "UPI00233EE896",
+      "databases": []
+    },
+    {
+      "id": "A1m::A1m_gp53",
+      "length": 786,
+      "crc64": "C2F2B62E62C5E186",
+      "found": false
+    },
+    {
+      "id": "A1m::A1m_gp57",
+      "length": 780,
+      "crc64": "4AF8F319AA3AB378",
+      "found": false
+    },
+    {
+      "id": "K13PH07C1L::K13PH07C1L_gp44",
+      "length": 575,
+      "crc64": "1BB332074E0FA2C4",
+      "found": false
+    },
+    {
+      "id": "K13PH07C1L::K13PH07C1L_gp45",
+      "length": 640,
+      "crc64": "2C5D4F3D83EC170F",
+      "found": false
+    },
+    {
+      "id": "K13PH07C1L::K13PH07C1L_gp57",
+      "length": 328,
+      "crc64": "B8CD64B3F39B4424",
+      "found": true,
+      "uniparc_id": "UPI003089149D",
+      "databases": []
+    },
+    {
+      "id": "K13PH07C1L::K13PH07C1L_gp61",
+      "length": 794,
+      "crc64": "342210305BB7738F",
+      "found": true,
+      "uniparc_id": "UPI00308F70B6",
+      "databases": []
+    },
+    {
+      "id": "K49PH164C2::K49PH164C2_gp58",
+      "length": 405,
+      "crc64": "2229F2750C0FF040",
+      "found": true,
+      "uniparc_id": "UPI00308ADD1A",
+      "databases": []
+    },
+    {
+      "id": "K65PH164::K65PH164_gp55",
+      "length": 448,
+      "crc64": "2EB77CB2EB030EC6",
+      "found": true,
+      "uniparc_id": "UPI00308F6DC0",
+      "databases": []
+    },
+    {
+      "id": "K65PH164::K65PH164_gp146",
+      "length": 1281,
+      "crc64": "BA48E929400FCC30",
+      "found": true,
+      "uniparc_id": "UPI003D41A5D7",
+      "databases": []
+    },
+    {
+      "id": "K65PH164::K65PH164_gp147",
+      "length": 378,
+      "crc64": "1BB3FD7FC948B045",
+      "found": true,
+      "uniparc_id": "UPI003092D176",
+      "databases": []
+    },
+    {
+      "id": "K65PH164::K65PH164_gp148",
+      "length": 215,
+      "crc64": "721180BB5B79DFE5",
+      "found": true,
+      "uniparc_id": "UPI00308F00C8",
+      "databases": []
+    },
+    {
+      "id": "K65PH164::K65PH164_gp149",
+      "length": 1477,
+      "crc64": "736768159D5E8AD3",
+      "found": null,
+      "error": "lookup failed after retries"
+    },
+    {
+      "id": "K82P1::K82P1_gp46",
+      "length": 791,
+      "crc64": "53272738998138B4",
+      "found": true,
+      "uniparc_id": "UPI0030918C39",
+      "databases": []
+    },
+    {
+      "id": "K82P1::K82P1_gp51",
+      "length": 792,
+      "crc64": "DDAA7B35C2593936",
+      "found": null,
+      "error": "lookup failed after retries"
+    },
+    {
+      "id": "K82P1::K82P1_gp52",
+      "length": 638,
+      "crc64": "46E3803840FD79ED",
+      "found": null,
+      "error": "lookup failed after retries"
+    },
+    {
+      "id": "K2064PH2::K2064PH2_gp23",
+      "length": 1141,
+      "crc64": "D96BF74EF32F6FDA",
+      "found": null,
+      "error": "lookup failed after retries"
+    },
+    {
+      "id": "K2064PH2::K2064PH2_gp25",
+      "length": 219,
+      "crc64": "36E36DB67F52CD93",
+      "found": null,
+      "error": "lookup failed after retries"
+    },
+    {
+      "id": "K2064PH2::K2064PH2_gp26",
+      "length": 882,
+      "crc64": "E38FFF911C88AD7A",
+      "found": null,
+      "error": "lookup failed after retries"
+    },
+    {
+      "id": "K2069PH1::K2069PH1_gp23",
+      "length": 1148,
+      "crc64": "584F6617B823ECE9",
+      "found": true,
+      "uniparc_id": "UPI002B29428C",
+      "databases": []
+    },
+    {
+      "id": "K2069PH1::K2069PH1_gp26",
+      "length": 894,
+      "crc64": "AAE6452EBD83072F",
+      "found": true,
+      "uniparc_id": "UPI002B29CCEE",
+      "databases": []
+    }
+  ]
+}

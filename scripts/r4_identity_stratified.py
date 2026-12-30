@@ -17,16 +17,23 @@ training and the test side of every split separately, not only for the corpus as
 A pair is assigned the maximum identity over the phage's receptor-binding proteins
 (phage side) and, separately, over the host's K-locus proteins (host side).
 
+The same analysis runs against either corpus. UniRef50 is the default; setting R4_CORPUS to
+uniref90 reads the UniRef90 hits instead and tags every output file with that corpus name, so
+the two sets of results sit side by side instead of overwriting each other.
+
 Usage: python3 -I code/scripts/r4_identity_stratified.py
+       R4_CORPUS=uniref90 python3 -I code/scripts/r4_identity_stratified.py
 Writes: reports/revision_jbcb_2027/r4_identity_stratified.{json,md}
         reports/revision_jbcb_2027/r4_identity_distribution.json
         reports/revision_jbcb_2027/r4_identity_train_test.json
         reports/revision_jbcb_2027/r4_identity_per_protein.csv
+        (with _uniref90 before the extension when R4_CORPUS=uniref90)
 """
 from __future__ import annotations
 
 import io
 import json
+import os
 from pathlib import Path
 
 import numpy as np
@@ -35,9 +42,22 @@ from scipy.stats import spearmanr
 from sklearn.metrics import average_precision_score, roc_auc_score
 
 ROOT = Path(__file__).resolve().parents[2]
-QDIR = ROOT / "data" / "cache" / "r4_uniref_query"
+CORPUS = os.environ.get("R4_CORPUS", "uniref50").lower()
+if CORPUS not in {"uniref50", "uniref90"}:
+    raise SystemExit(f"R4_CORPUS must be uniref50 or uniref90, not {CORPUS!r}")
+# The query set is shared; only the hits differ, so UniRef90 keeps its own cache directory.
+QDIR = ROOT / "data" / "cache" / ("r4_uniref_query" if CORPUS == "uniref50"
+                                  else "r4_uniref90_query")
+QUERY_DIR = ROOT / "data" / "cache" / "r4_uniref_query"
 PRED = ROOT / "data" / "processed" / "predictions"
 OUT = ROOT / "reports" / "revision_jbcb_2027"
+SUFFIX = "" if CORPUS == "uniref50" else "_uniref90"
+
+
+def out_path(name: str) -> Path:
+    """Insert the corpus tag before the extension so the two runs do not collide."""
+    stem, _, ext = name.rpartition(".")
+    return OUT / f"{stem}{SUFFIX}.{ext}"
 
 SEEDS = [42, 43, 44, 45, 46]
 SPLITS = ["random_pair", "phage_random", "klocus_group", "phage_component", "rbp_cluster"]
@@ -87,7 +107,7 @@ def assign_identity(best: pd.DataFrame) -> tuple[dict[str, float], dict[str, flo
     A protein with no qualifying hit is treated as 0% identity: nothing in the corpus
     aligns over at least half of it.
     """
-    meta = json.loads((QDIR / "query_meta.json").read_text(encoding="utf-8"))
+    meta = json.loads((QUERY_DIR / "query_meta.json").read_text(encoding="utf-8"))
     ident = dict(zip(best["query"], best["identity_pct"]))
 
     phage: dict[str, float] = {}
@@ -126,7 +146,7 @@ def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     best = load_max_identity()
     phage_ident, host_ident = assign_identity(best)
-    meta = json.loads((QDIR / "query_meta.json").read_text(encoding="utf-8"))
+    meta = json.loads((QUERY_DIR / "query_meta.json").read_text(encoding="utf-8"))
 
     # (a) distribution of maximum identity, per protein and per phage/host
     ident = dict(zip(best["query"], best["identity_pct"]))
@@ -140,7 +160,7 @@ def main() -> None:
         "per_phage_max": summarise(list(phage_ident.values())),
         "per_host_max": summarise(list(host_ident.values())),
     }
-    (OUT / "r4_identity_distribution.json").write_text(
+    (out_path("r4_identity_distribution.json")).write_text(
         json.dumps(dist, indent=2, ensure_ascii=False), encoding="utf-8")
 
     # Per-protein identities, so the supplementary figure can show the whole distribution
@@ -154,7 +174,7 @@ def main() -> None:
             per_protein.append({"query": q, "kind": kind, "entity_id": info[key],
                                 "identity_pct": ident.get(q, 0.0), "best_target": t,
                                 "qcov": c, "evalue": e})
-    pd.DataFrame(per_protein).to_csv(OUT / "r4_identity_per_protein.csv", index=False)
+    pd.DataFrame(per_protein).to_csv(out_path("r4_identity_per_protein.csv"), index=False)
 
     # (b) ROC-AUC stratified by identity band
     rows = []
@@ -204,7 +224,7 @@ def main() -> None:
             "train_hosts": summarise([host_ident.get(h, 0.0) for h in all_hosts - pooled_te_ho]),
         }
         train_test["splits"].append(entry)
-    (OUT / "r4_identity_train_test.json").write_text(
+    (out_path("r4_identity_train_test.json")).write_text(
         json.dumps(train_test, indent=2, ensure_ascii=False), encoding="utf-8")
 
     # (d) identity as a continuous variable, not only in bands. If exposure drove accuracy,
@@ -237,7 +257,7 @@ def main() -> None:
 
     result = {"distribution": dist, "train_test": train_test,
               "per_phage_identity_vs_auc": continuous, "stratified": rows}
-    (OUT / "r4_identity_stratified.json").write_text(
+    (out_path("r4_identity_stratified.json")).write_text(
         json.dumps(result, indent=2, ensure_ascii=False), encoding="utf-8")
 
     # Markdown summary: the phage side, which is where the editor's concern bites.
@@ -284,7 +304,7 @@ def main() -> None:
         flag = "yes" if method in PRETRAINED else "no"
         lines.append(f"| {method} | {flag} | " + " | ".join(cells) + " |")
     lines.append("")
-    (OUT / "r4_identity_stratified.md").write_text("\n".join(lines), encoding="utf-8")
+    (out_path("r4_identity_stratified.md")).write_text("\n".join(lines), encoding="utf-8")
 
     print(f"queries with a qualifying hit : {len(best)} / {len(meta['rbp']) + len(meta['host'])}")
     print(f"RBP median identity           : {dist['receptor_binding_proteins']['median']}")

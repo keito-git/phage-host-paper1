@@ -7,7 +7,10 @@ Panel (b) answers the second: ROC-AUC within identity bands, with the pretrainin
 baseline drawn alongside the ESM-2 model. If pretraining exposure produced our numbers, the
 gap between the two should widen as identity rises.
 
-Usage: python3 -I code/scripts/r4_figure_identity.py [--outdir <dir>]
+The corpus is selectable. UniRef50 is the default; --corpus uniref90 reads the UniRef90
+results and writes the figure under its own name, so neither run overwrites the other.
+
+Usage: python3 -I code/scripts/r4_figure_identity.py [--outdir <dir>] [--corpus uniref50]
 """
 from __future__ import annotations
 
@@ -26,6 +29,13 @@ REPORTS = ROOT / "reports" / "revision_jbcb_2027"
 
 # Okabe-Ito: safe for the common forms of colour vision deficiency.
 BLUE, ORANGE, GREY, GREEN = "#0072B2", "#E69F00", "#666666", "#009E73"
+
+# The splits carry their manuscript names in the figure, not their code names.
+SPLIT_NAMES = {"klocus_group": "Host K-locus split",
+               "rbp_cluster": "RBP-cluster split",
+               "phage_component": "Phage-level split",
+               "phage_random": "Random phage split",
+               "random_pair": "Random pair split"}
 
 RC = {
     "font.family": "serif",
@@ -55,7 +65,7 @@ def panel_label(ax, text: str) -> None:
             fontsize=10, fontweight="bold", va="bottom", ha="left")
 
 
-def panel_a(ax, per_protein: pd.DataFrame) -> None:
+def panel_a(ax, per_protein: pd.DataFrame, corpus_label: str) -> None:
     """Empirical cumulative distribution of maximum identity to the corpus."""
     for kind, colour, label in [("rbp", BLUE, "Phage receptor-binding proteins"),
                                 ("host", ORANGE, "Host K-locus proteins")]:
@@ -67,13 +77,13 @@ def panel_a(ax, per_protein: pd.DataFrame) -> None:
                 label=f"{label} (n={v.size})")
     ax.set_xlim(0, 100)
     ax.set_ylim(0, 1.0)
-    ax.set_xlabel("Maximum sequence identity to UniRef50 2021_04 (%)")
+    ax.set_xlabel(f"Maximum sequence identity to {corpus_label} (%)")
     ax.set_ylabel("Cumulative fraction of proteins")
     ax.axvline(50, color=GREY, lw=0.7, ls=":")
     ax.legend(loc="upper left", frameon=False)
 
 
-def panel_b(ax, stratified: pd.DataFrame) -> None:
+def panel_b(ax, stratified: pd.DataFrame, corpus_label: str) -> None:
     """ROC-AUC per identity band, ESM-2 against the pretraining-free control.
 
     Only bands for which a ROC-AUC exists are drawn. The lowest bands hold at most a single
@@ -106,40 +116,45 @@ def panel_b(ax, stratified: pd.DataFrame) -> None:
                 continue
             tag = "ESM-2" if method == PRETRAINED else "no pretraining"
             ax.plot(np.asarray(keep), y, color=colour, ls=ls, marker=marker,
-                    ms=3.5, lw=1.3, label=f"{split} / {tag}")
+                    ms=3.5, lw=1.3, label=f"{SPLIT_NAMES[split]} / {tag}")
     ax.axhline(0.5, color=GREY, lw=0.7, ls=":")
     ax.set_xticks(x)
     ax.set_xticklabels(bands)
-    ax.set_xlabel("Maximum identity of the phage's proteins to UniRef50 2021_04")
+    ax.set_xlabel(f"Maximum identity of the phage's proteins to {corpus_label}")
     ax.set_ylabel("ROC-AUC")
     ax.set_ylim(0.3, 1.0)
-    ax.legend(loc="upper left", frameon=False, ncol=1)
+    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.30), ncol=2,
+              frameon=False, handlelength=2.4, columnspacing=1.4)
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--outdir", default=str(ROOT / "投稿用_JBCB_2026-12-23" / "figures"))
+    ap.add_argument("--corpus", default="uniref50", choices=["uniref50", "uniref90"])
     args = ap.parse_args()
     outdir = Path(args.outdir)
     outdir.mkdir(parents=True, exist_ok=True)
+    suffix = "" if args.corpus == "uniref50" else "_uniref90"
+    stem = "fig_pretraining_identity" + suffix
 
-    per_protein = pd.read_csv(REPORTS / "r4_identity_per_protein.csv")
+    per_protein = pd.read_csv(REPORTS / f"r4_identity_per_protein{suffix}.csv")
     stratified = pd.DataFrame(
-        json.loads((REPORTS / "r4_identity_stratified.json").read_text(encoding="utf-8"))
-        ["stratified"])
+        json.loads((REPORTS / f"r4_identity_stratified{suffix}.json")
+                   .read_text(encoding="utf-8"))["stratified"])
 
     with plt.rc_context(RC):
-        fig, axes = plt.subplots(1, 2, figsize=(7.2, 3.0))
-        panel_a(axes[0], per_protein)
-        panel_b(axes[1], stratified)
+        fig, axes = plt.subplots(1, 2, figsize=(7.2, 3.3))
+        corpus_label = "UniRef50 2021_04" if args.corpus == "uniref50" else "UniRef90 2021_04"
+        panel_a(axes[0], per_protein, corpus_label)
+        panel_b(axes[1], stratified, corpus_label)
         panel_label(axes[0], "(a)")
         panel_label(axes[1], "(b)")
         fig.tight_layout()
         for ext in ("pdf", "png"):
-            fig.savefig(outdir / f"fig_pretraining_identity.{ext}",
+            fig.savefig(outdir / f"{stem}.{ext}",
                         bbox_inches="tight", dpi=400 if ext == "png" else None)
         plt.close(fig)
-    print(f"written: {outdir / 'fig_pretraining_identity.pdf'}")
+    print(f"written: {outdir / (stem + '.pdf')}")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,1774 @@
+{
+  "min_query_coverage": 0.5,
+  "thresholds": [
+    30.0,
+    40.0
+  ],
+  "pair_similarity_rule": "phage side: max identity of the phage's RBPs to the RBPs of training-partition phages",
+  "corpora": {
+    "uniref50": [
+      {
+        "split": "random_pair",
+        "method": "esm650_xgb",
+        "uses_pretraining": true,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 7505,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "random_pair",
+        "method": "esm650_xgb",
+        "uses_pretraining": true,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 7505,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "random_pair",
+        "method": "esm650_logreg",
+        "uses_pretraining": true,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 7505,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "random_pair",
+        "method": "esm650_logreg",
+        "uses_pretraining": true,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 7505,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "random_pair",
+        "method": "simple_xgb",
+        "uses_pretraining": false,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 7505,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "random_pair",
+        "method": "simple_xgb",
+        "uses_pretraining": false,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 7505,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "random_pair",
+        "method": "simple_logreg",
+        "uses_pretraining": false,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 7505,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "random_pair",
+        "method": "simple_logreg",
+        "uses_pretraining": false,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 7505,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_random",
+        "method": "esm650_xgb",
+        "uses_pretraining": true,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 7544,
+        "n_low_train_similarity": 952,
+        "group_A_high_pretrain": {
+          "n_pairs": 952,
+          "n_pos": 17,
+          "n_phages": 7,
+          "roc_auc": 0.4799622522805914,
+          "pr_auc": 0.0181476689680587
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_random",
+        "method": "esm650_xgb",
+        "uses_pretraining": true,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 7544,
+        "n_low_train_similarity": 1538,
+        "group_A_high_pretrain": {
+          "n_pairs": 1400,
+          "n_pos": 120,
+          "n_phages": 9,
+          "roc_auc": 0.7000618489583333,
+          "pr_auc": 0.17798030068119605
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 138,
+          "n_pos": 0,
+          "n_phages": 1,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_random",
+        "method": "esm650_logreg",
+        "uses_pretraining": true,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 7544,
+        "n_low_train_similarity": 952,
+        "group_A_high_pretrain": {
+          "n_pairs": 952,
+          "n_pos": 17,
+          "n_phages": 7,
+          "roc_auc": 0.5986159169550174,
+          "pr_auc": 0.030796263659984422
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_random",
+        "method": "esm650_logreg",
+        "uses_pretraining": true,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 7544,
+        "n_low_train_similarity": 1538,
+        "group_A_high_pretrain": {
+          "n_pairs": 1400,
+          "n_pos": 120,
+          "n_phages": 9,
+          "roc_auc": 0.7111035156250001,
+          "pr_auc": 0.2238433995428475
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 138,
+          "n_pos": 0,
+          "n_phages": 1,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_random",
+        "method": "simple_xgb",
+        "uses_pretraining": false,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 7544,
+        "n_low_train_similarity": 952,
+        "group_A_high_pretrain": {
+          "n_pairs": 952,
+          "n_pos": 17,
+          "n_phages": 7,
+          "roc_auc": 0.5338156653035546,
+          "pr_auc": 0.02416789800191714
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_random",
+        "method": "simple_xgb",
+        "uses_pretraining": false,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 7544,
+        "n_low_train_similarity": 1538,
+        "group_A_high_pretrain": {
+          "n_pairs": 1400,
+          "n_pos": 120,
+          "n_phages": 9,
+          "roc_auc": 0.6770930989583334,
+          "pr_auc": 0.17249221274564094
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 138,
+          "n_pos": 0,
+          "n_phages": 1,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_random",
+        "method": "simple_logreg",
+        "uses_pretraining": false,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 7544,
+        "n_low_train_similarity": 952,
+        "group_A_high_pretrain": {
+          "n_pairs": 952,
+          "n_pos": 17,
+          "n_phages": 7,
+          "roc_auc": 0.47983642654922926,
+          "pr_auc": 0.019210460449115875
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_random",
+        "method": "simple_logreg",
+        "uses_pretraining": false,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 7544,
+        "n_low_train_similarity": 1538,
+        "group_A_high_pretrain": {
+          "n_pairs": 1400,
+          "n_pos": 120,
+          "n_phages": 9,
+          "roc_auc": 0.528916015625,
+          "pr_auc": 0.08285511749070901
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 138,
+          "n_pos": 0,
+          "n_phages": 1,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "klocus_group",
+        "method": "esm650_xgb",
+        "uses_pretraining": true,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 7044,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "klocus_group",
+        "method": "esm650_xgb",
+        "uses_pretraining": true,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 7044,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "klocus_group",
+        "method": "esm650_logreg",
+        "uses_pretraining": true,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 7044,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "klocus_group",
+        "method": "esm650_logreg",
+        "uses_pretraining": true,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 7044,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "klocus_group",
+        "method": "simple_xgb",
+        "uses_pretraining": false,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 7044,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "klocus_group",
+        "method": "simple_xgb",
+        "uses_pretraining": false,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 7044,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "klocus_group",
+        "method": "simple_logreg",
+        "uses_pretraining": false,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 7044,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "klocus_group",
+        "method": "simple_logreg",
+        "uses_pretraining": false,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 7044,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_component",
+        "method": "esm650_xgb",
+        "uses_pretraining": true,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 2304,
+        "n_low_train_similarity": 1552,
+        "group_A_high_pretrain": {
+          "n_pairs": 1552,
+          "n_pos": 109,
+          "n_phages": 13,
+          "roc_auc": 0.6560046284816927,
+          "pr_auc": 0.13531973049014623
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_component",
+        "method": "esm650_xgb",
+        "uses_pretraining": true,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 2304,
+        "n_low_train_similarity": 1614,
+        "group_A_high_pretrain": {
+          "n_pairs": 1476,
+          "n_pos": 110,
+          "n_phages": 13,
+          "roc_auc": 0.6437042459736456,
+          "pr_auc": 0.13560758870803374
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 138,
+          "n_pos": 0,
+          "n_phages": 1,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_component",
+        "method": "esm650_logreg",
+        "uses_pretraining": true,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 2304,
+        "n_low_train_similarity": 1552,
+        "group_A_high_pretrain": {
+          "n_pairs": 1552,
+          "n_pos": 109,
+          "n_phages": 13,
+          "roc_auc": 0.5801814517410848,
+          "pr_auc": 0.08310985254239178
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_component",
+        "method": "esm650_logreg",
+        "uses_pretraining": true,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 2304,
+        "n_low_train_similarity": 1614,
+        "group_A_high_pretrain": {
+          "n_pairs": 1476,
+          "n_pos": 110,
+          "n_phages": 13,
+          "roc_auc": 0.6166711034207374,
+          "pr_auc": 0.11341101870699816
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 138,
+          "n_pos": 0,
+          "n_phages": 1,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_component",
+        "method": "simple_xgb",
+        "uses_pretraining": false,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 2304,
+        "n_low_train_similarity": 1552,
+        "group_A_high_pretrain": {
+          "n_pairs": 1552,
+          "n_pos": 109,
+          "n_phages": 13,
+          "roc_auc": 0.49362630096575055,
+          "pr_auc": 0.06676953177739348
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_component",
+        "method": "simple_xgb",
+        "uses_pretraining": false,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 2304,
+        "n_low_train_similarity": 1614,
+        "group_A_high_pretrain": {
+          "n_pairs": 1476,
+          "n_pos": 110,
+          "n_phages": 13,
+          "roc_auc": 0.496219885531745,
+          "pr_auc": 0.07016677608562057
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 138,
+          "n_pos": 0,
+          "n_phages": 1,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_component",
+        "method": "simple_logreg",
+        "uses_pretraining": false,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 2304,
+        "n_low_train_similarity": 1552,
+        "group_A_high_pretrain": {
+          "n_pairs": 1552,
+          "n_pos": 109,
+          "n_phages": 13,
+          "roc_auc": 0.5971567898173403,
+          "pr_auc": 0.08465353313023574
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_component",
+        "method": "simple_logreg",
+        "uses_pretraining": false,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 2304,
+        "n_low_train_similarity": 1614,
+        "group_A_high_pretrain": {
+          "n_pairs": 1476,
+          "n_pos": 110,
+          "n_phages": 13,
+          "roc_auc": 0.565592972181552,
+          "pr_auc": 0.080225590911045
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 138,
+          "n_pos": 0,
+          "n_phages": 1,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "rbp_cluster",
+        "method": "esm650_xgb",
+        "uses_pretraining": true,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 6378,
+        "n_low_train_similarity": 662,
+        "group_A_high_pretrain": {
+          "n_pairs": 662,
+          "n_pos": 48,
+          "n_phages": 6,
+          "roc_auc": 0.6763029315960912,
+          "pr_auc": 0.1274996731540007
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "rbp_cluster",
+        "method": "esm650_xgb",
+        "uses_pretraining": true,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 6378,
+        "n_low_train_similarity": 1724,
+        "group_A_high_pretrain": {
+          "n_pairs": 1724,
+          "n_pos": 143,
+          "n_phages": 13,
+          "roc_auc": 0.6596073123587355,
+          "pr_auc": 0.14694566313166937
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "rbp_cluster",
+        "method": "esm650_logreg",
+        "uses_pretraining": true,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 6378,
+        "n_low_train_similarity": 662,
+        "group_A_high_pretrain": {
+          "n_pairs": 662,
+          "n_pos": 48,
+          "n_phages": 6,
+          "roc_auc": 0.7852538002171553,
+          "pr_auc": 0.18958149058421944
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "rbp_cluster",
+        "method": "esm650_logreg",
+        "uses_pretraining": true,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 6378,
+        "n_low_train_similarity": 1724,
+        "group_A_high_pretrain": {
+          "n_pairs": 1724,
+          "n_pos": 143,
+          "n_phages": 13,
+          "roc_auc": 0.5932732668975553,
+          "pr_auc": 0.10828112614327864
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "rbp_cluster",
+        "method": "simple_xgb",
+        "uses_pretraining": false,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 6378,
+        "n_low_train_similarity": 662,
+        "group_A_high_pretrain": {
+          "n_pairs": 662,
+          "n_pos": 48,
+          "n_phages": 6,
+          "roc_auc": 0.5686414223669924,
+          "pr_auc": 0.08734359970475541
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "rbp_cluster",
+        "method": "simple_xgb",
+        "uses_pretraining": false,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 6378,
+        "n_low_train_similarity": 1724,
+        "group_A_high_pretrain": {
+          "n_pairs": 1724,
+          "n_pos": 143,
+          "n_phages": 13,
+          "roc_auc": 0.5851656250138224,
+          "pr_auc": 0.10266608311317556
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "rbp_cluster",
+        "method": "simple_logreg",
+        "uses_pretraining": false,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 6378,
+        "n_low_train_similarity": 662,
+        "group_A_high_pretrain": {
+          "n_pairs": 662,
+          "n_pos": 48,
+          "n_phages": 6,
+          "roc_auc": 0.3043227470141151,
+          "pr_auc": 0.04915972119767171
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "rbp_cluster",
+        "method": "simple_logreg",
+        "uses_pretraining": false,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 6378,
+        "n_low_train_similarity": 1724,
+        "group_A_high_pretrain": {
+          "n_pairs": 1724,
+          "n_pos": 143,
+          "n_phages": 13,
+          "roc_auc": 0.5051728789869208,
+          "pr_auc": 0.0994243618971778
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      }
+    ],
+    "uniref90": [
+      {
+        "split": "random_pair",
+        "method": "esm650_xgb",
+        "uses_pretraining": true,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 7505,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "random_pair",
+        "method": "esm650_xgb",
+        "uses_pretraining": true,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 7505,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "random_pair",
+        "method": "esm650_logreg",
+        "uses_pretraining": true,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 7505,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "random_pair",
+        "method": "esm650_logreg",
+        "uses_pretraining": true,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 7505,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "random_pair",
+        "method": "simple_xgb",
+        "uses_pretraining": false,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 7505,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "random_pair",
+        "method": "simple_xgb",
+        "uses_pretraining": false,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 7505,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "random_pair",
+        "method": "simple_logreg",
+        "uses_pretraining": false,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 7505,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "random_pair",
+        "method": "simple_logreg",
+        "uses_pretraining": false,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 7505,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_random",
+        "method": "esm650_xgb",
+        "uses_pretraining": true,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 7544,
+        "n_low_train_similarity": 952,
+        "group_A_high_pretrain": {
+          "n_pairs": 952,
+          "n_pos": 17,
+          "n_phages": 7,
+          "roc_auc": 0.4799622522805914,
+          "pr_auc": 0.0181476689680587
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_random",
+        "method": "esm650_xgb",
+        "uses_pretraining": true,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 7544,
+        "n_low_train_similarity": 1538,
+        "group_A_high_pretrain": {
+          "n_pairs": 1400,
+          "n_pos": 120,
+          "n_phages": 9,
+          "roc_auc": 0.7000618489583333,
+          "pr_auc": 0.17798030068119605
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 138,
+          "n_pos": 0,
+          "n_phages": 1,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_random",
+        "method": "esm650_logreg",
+        "uses_pretraining": true,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 7544,
+        "n_low_train_similarity": 952,
+        "group_A_high_pretrain": {
+          "n_pairs": 952,
+          "n_pos": 17,
+          "n_phages": 7,
+          "roc_auc": 0.5986159169550174,
+          "pr_auc": 0.030796263659984422
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_random",
+        "method": "esm650_logreg",
+        "uses_pretraining": true,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 7544,
+        "n_low_train_similarity": 1538,
+        "group_A_high_pretrain": {
+          "n_pairs": 1400,
+          "n_pos": 120,
+          "n_phages": 9,
+          "roc_auc": 0.7111035156250001,
+          "pr_auc": 0.2238433995428475
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 138,
+          "n_pos": 0,
+          "n_phages": 1,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_random",
+        "method": "simple_xgb",
+        "uses_pretraining": false,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 7544,
+        "n_low_train_similarity": 952,
+        "group_A_high_pretrain": {
+          "n_pairs": 952,
+          "n_pos": 17,
+          "n_phages": 7,
+          "roc_auc": 0.5338156653035546,
+          "pr_auc": 0.02416789800191714
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_random",
+        "method": "simple_xgb",
+        "uses_pretraining": false,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 7544,
+        "n_low_train_similarity": 1538,
+        "group_A_high_pretrain": {
+          "n_pairs": 1400,
+          "n_pos": 120,
+          "n_phages": 9,
+          "roc_auc": 0.6770930989583334,
+          "pr_auc": 0.17249221274564094
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 138,
+          "n_pos": 0,
+          "n_phages": 1,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_random",
+        "method": "simple_logreg",
+        "uses_pretraining": false,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 7544,
+        "n_low_train_similarity": 952,
+        "group_A_high_pretrain": {
+          "n_pairs": 952,
+          "n_pos": 17,
+          "n_phages": 7,
+          "roc_auc": 0.47983642654922926,
+          "pr_auc": 0.019210460449115875
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_random",
+        "method": "simple_logreg",
+        "uses_pretraining": false,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 7544,
+        "n_low_train_similarity": 1538,
+        "group_A_high_pretrain": {
+          "n_pairs": 1400,
+          "n_pos": 120,
+          "n_phages": 9,
+          "roc_auc": 0.528916015625,
+          "pr_auc": 0.08285511749070901
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 138,
+          "n_pos": 0,
+          "n_phages": 1,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "klocus_group",
+        "method": "esm650_xgb",
+        "uses_pretraining": true,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 7044,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "klocus_group",
+        "method": "esm650_xgb",
+        "uses_pretraining": true,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 7044,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "klocus_group",
+        "method": "esm650_logreg",
+        "uses_pretraining": true,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 7044,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "klocus_group",
+        "method": "esm650_logreg",
+        "uses_pretraining": true,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 7044,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "klocus_group",
+        "method": "simple_xgb",
+        "uses_pretraining": false,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 7044,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "klocus_group",
+        "method": "simple_xgb",
+        "uses_pretraining": false,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 7044,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "klocus_group",
+        "method": "simple_logreg",
+        "uses_pretraining": false,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 7044,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "klocus_group",
+        "method": "simple_logreg",
+        "uses_pretraining": false,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 7044,
+        "n_low_train_similarity": 0,
+        "group_A_high_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_component",
+        "method": "esm650_xgb",
+        "uses_pretraining": true,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 2304,
+        "n_low_train_similarity": 1552,
+        "group_A_high_pretrain": {
+          "n_pairs": 1552,
+          "n_pos": 109,
+          "n_phages": 13,
+          "roc_auc": 0.6560046284816927,
+          "pr_auc": 0.13531973049014623
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_component",
+        "method": "esm650_xgb",
+        "uses_pretraining": true,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 2304,
+        "n_low_train_similarity": 1614,
+        "group_A_high_pretrain": {
+          "n_pairs": 1476,
+          "n_pos": 110,
+          "n_phages": 13,
+          "roc_auc": 0.6437042459736456,
+          "pr_auc": 0.13560758870803374
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 138,
+          "n_pos": 0,
+          "n_phages": 1,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_component",
+        "method": "esm650_logreg",
+        "uses_pretraining": true,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 2304,
+        "n_low_train_similarity": 1552,
+        "group_A_high_pretrain": {
+          "n_pairs": 1552,
+          "n_pos": 109,
+          "n_phages": 13,
+          "roc_auc": 0.5801814517410848,
+          "pr_auc": 0.08310985254239178
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_component",
+        "method": "esm650_logreg",
+        "uses_pretraining": true,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 2304,
+        "n_low_train_similarity": 1614,
+        "group_A_high_pretrain": {
+          "n_pairs": 1476,
+          "n_pos": 110,
+          "n_phages": 13,
+          "roc_auc": 0.6166711034207374,
+          "pr_auc": 0.11341101870699816
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 138,
+          "n_pos": 0,
+          "n_phages": 1,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_component",
+        "method": "simple_xgb",
+        "uses_pretraining": false,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 2304,
+        "n_low_train_similarity": 1552,
+        "group_A_high_pretrain": {
+          "n_pairs": 1552,
+          "n_pos": 109,
+          "n_phages": 13,
+          "roc_auc": 0.49362630096575055,
+          "pr_auc": 0.06676953177739348
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_component",
+        "method": "simple_xgb",
+        "uses_pretraining": false,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 2304,
+        "n_low_train_similarity": 1614,
+        "group_A_high_pretrain": {
+          "n_pairs": 1476,
+          "n_pos": 110,
+          "n_phages": 13,
+          "roc_auc": 0.496219885531745,
+          "pr_auc": 0.07016677608562057
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 138,
+          "n_pos": 0,
+          "n_phages": 1,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_component",
+        "method": "simple_logreg",
+        "uses_pretraining": false,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 2304,
+        "n_low_train_similarity": 1552,
+        "group_A_high_pretrain": {
+          "n_pairs": 1552,
+          "n_pos": 109,
+          "n_phages": 13,
+          "roc_auc": 0.5971567898173403,
+          "pr_auc": 0.08465353313023574
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "phage_component",
+        "method": "simple_logreg",
+        "uses_pretraining": false,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 2304,
+        "n_low_train_similarity": 1614,
+        "group_A_high_pretrain": {
+          "n_pairs": 1476,
+          "n_pos": 110,
+          "n_phages": 13,
+          "roc_auc": 0.565592972181552,
+          "pr_auc": 0.080225590911045
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 138,
+          "n_pos": 0,
+          "n_phages": 1,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "rbp_cluster",
+        "method": "esm650_xgb",
+        "uses_pretraining": true,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 6378,
+        "n_low_train_similarity": 662,
+        "group_A_high_pretrain": {
+          "n_pairs": 662,
+          "n_pos": 48,
+          "n_phages": 6,
+          "roc_auc": 0.6763029315960912,
+          "pr_auc": 0.1274996731540007
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "rbp_cluster",
+        "method": "esm650_xgb",
+        "uses_pretraining": true,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 6378,
+        "n_low_train_similarity": 1724,
+        "group_A_high_pretrain": {
+          "n_pairs": 1724,
+          "n_pos": 143,
+          "n_phages": 13,
+          "roc_auc": 0.6596073123587355,
+          "pr_auc": 0.14694566313166937
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "rbp_cluster",
+        "method": "esm650_logreg",
+        "uses_pretraining": true,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 6378,
+        "n_low_train_similarity": 662,
+        "group_A_high_pretrain": {
+          "n_pairs": 662,
+          "n_pos": 48,
+          "n_phages": 6,
+          "roc_auc": 0.7852538002171553,
+          "pr_auc": 0.18958149058421944
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "rbp_cluster",
+        "method": "esm650_logreg",
+        "uses_pretraining": true,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 6378,
+        "n_low_train_similarity": 1724,
+        "group_A_high_pretrain": {
+          "n_pairs": 1724,
+          "n_pos": 143,
+          "n_phages": 13,
+          "roc_auc": 0.5932732668975553,
+          "pr_auc": 0.10828112614327864
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "rbp_cluster",
+        "method": "simple_xgb",
+        "uses_pretraining": false,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 6378,
+        "n_low_train_similarity": 662,
+        "group_A_high_pretrain": {
+          "n_pairs": 662,
+          "n_pos": 48,
+          "n_phages": 6,
+          "roc_auc": 0.5686414223669924,
+          "pr_auc": 0.08734359970475541
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "rbp_cluster",
+        "method": "simple_xgb",
+        "uses_pretraining": false,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 6378,
+        "n_low_train_similarity": 1724,
+        "group_A_high_pretrain": {
+          "n_pairs": 1724,
+          "n_pos": 143,
+          "n_phages": 13,
+          "roc_auc": 0.5851656250138224,
+          "pr_auc": 0.10266608311317556
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "rbp_cluster",
+        "method": "simple_logreg",
+        "uses_pretraining": false,
+        "threshold_pct": 30.0,
+        "n_test_pairs_total": 6378,
+        "n_low_train_similarity": 662,
+        "group_A_high_pretrain": {
+          "n_pairs": 662,
+          "n_pos": 48,
+          "n_phages": 6,
+          "roc_auc": 0.3043227470141151,
+          "pr_auc": 0.04915972119767171
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      },
+      {
+        "split": "rbp_cluster",
+        "method": "simple_logreg",
+        "uses_pretraining": false,
+        "threshold_pct": 40.0,
+        "n_test_pairs_total": 6378,
+        "n_low_train_similarity": 1724,
+        "group_A_high_pretrain": {
+          "n_pairs": 1724,
+          "n_pos": 143,
+          "n_phages": 13,
+          "roc_auc": 0.5051728789869208,
+          "pr_auc": 0.0994243618971778
+        },
+        "group_B_low_pretrain": {
+          "n_pairs": 0,
+          "n_pos": 0,
+          "n_phages": 0,
+          "roc_auc": null,
+          "pr_auc": null
+        }
+      }
+    ]
+  }
+}
